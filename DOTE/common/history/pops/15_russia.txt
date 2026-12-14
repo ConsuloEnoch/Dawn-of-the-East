@@ -1,0 +1,485 @@
+﻿POPS = {
+	s:STATE_VILNIUS = {
+		region_state:RUS = {
+			create_pop = { culture = polish pop_type = aristocrats size = 4654 }
+			create_pop = { culture = byelorussian religion = catholic size = 152163 }
+			create_pop = { culture = latvian size = 267 }
+			create_pop = { culture = lithuanian size = 185002 }
+			create_pop = { culture = russian size = 41397 }
+			create_pop = { culture = polish size = 73344 }
+			create_pop = { culture = east_german size = 2133 }
+			create_pop = { culture = tatar size = 621 }
+			create_pop = { culture = ukrainian religion = catholic size = 517 }
+			create_pop = { culture = ashkenazi size = 79902 }
+		}
+	}
+
+	s:STATE_COURLAND = {
+		region_state:UBD = {
+			create_pop = { culture = latvian size = 363754 }
+			create_pop = { culture = east_german pop_type = aristocrats size = 5131 }
+			create_pop = { culture = east_german size = 31680 }
+			create_pop = { culture = ashkenazi size = 27124 }
+			create_pop = { culture = russian size = 18406 }
+			create_pop = { culture = lithuanian size = 13078 }
+			create_pop = { culture = polish size = 9687 }
+			create_pop = { culture = ugrian religion = protestant size = 2422 }
+			create_pop = { culture = byelorussian size = 8718 }
+		}
+	}
+
+	s:STATE_TARTU = {
+		region_state:UBD = {
+			create_pop = { culture = estonian size = 291504 }
+			create_pop = { culture = east_german pop_type = aristocrats size = 2834 }
+			create_pop = { culture = latvian size = 2234 }
+			create_pop = { culture = russian size = 11311 }
+			create_pop = { culture = east_german size = 7117 }
+		}
+	}
+
+	s:STATE_TALINN = {
+		region_state:UBD = {
+			create_pop = { culture = swedish pop_type = aristocrats size = 614 }
+			create_pop = { culture = east_german pop_type = aristocrats size = 2046 }
+			create_pop = { culture = estonian size = 286707 }
+			create_pop = { culture = russian size = 16162 }
+			create_pop = { culture = swedish size = 3911 }
+			create_pop = { culture = east_german size = 10560 }
+		}
+	}
+
+	s:STATE_RIGA = {
+		region_state:UBD = {
+			create_pop = { culture = latvian religion = protestant size = 372500 }
+			create_pop = { culture = east_german religion = protestant size = 57500 }
+			create_pop = { culture = russian religion = orthodox size = 40000 }
+			create_pop = { culture = ashkenazi religion = jewish pop_type = shopkeepers size = 30000 }
+		}
+		region_state:RUS = {
+			create_pop = { culture = latvian size = 100895 }
+			create_pop = { culture = east_german size = 1699 }
+			create_pop = { culture = ashkenazi size = 25383 }
+			create_pop = { culture = polish size = 24620 }
+			create_pop = { culture = russian size = 31004 }
+			create_pop = { culture = byelorussian size = 26399 }
+		}
+	}
+
+	s:STATE_LITHUANIA = {
+		region_state:RUS = {
+			create_pop = { culture = lithuanian religion = catholic size = 441000 }
+			create_pop = { culture = ashkenazi religion = jewish size = 94500 }
+			create_pop = { culture = polish religion = catholic size = 44100 }
+			create_pop = { culture = east_german religion = protestant size = 25200 }
+			create_pop = { culture = byelorussian religion = orthodox size = 25200 }
+		}
+	}
+
+	s:STATE_MAZOVIA = {
+		region_state:RUS = {
+			create_pop = { culture = polish religion = catholic size = 390477 }
+			create_pop = { culture = byelorussian religion = catholic size = 145200 }
+			create_pop = { culture = ashkenazi religion = jewish size = 118800 }
+			create_pop = { culture = ukrainian religion = orthodox size = 52800 }
+			create_pop = { culture = ashkenazi religion = jewish pop_type = shopkeepers size = 7273 }
+			create_pop = { culture = north_german religion = protestant size = 6061 }
+		}
+		region_state:PRU = {
+			create_pop = { culture = polish religion = catholic size = 467523 }
+			create_pop = { culture = ashkenazi religion = jewish pop_type = shopkeepers size = 71927 }
+			create_pop = { culture = north_german religion = protestant size = 59939 }
+		}
+	}
+
+	s:STATE_GREATER_POLAND = {
+		region_state:POL = {
+			create_pop = { culture = polish religion = catholic size = 909734 }
+			create_pop = { culture = ashkenazi religion = jewish size = 206207 }
+			create_pop = { culture = east_german religion = protestant size = 48520 }
+			create_pop = { culture = russian religion = orthodox size = 48520 }
+		}
+		region_state:PRU = {
+			create_pop = { culture = polish religion = catholic size = 1049966 }
+			create_pop = { culture = ashkenazi religion = jewish size = 189693 }
+			create_pop = { culture = north_german religion = protestant size = 166400 }
+			create_pop = { culture = east_german religion = protestant size = 5480 }
+			create_pop = { culture = russian religion = orthodox size = 5480 }
+		}
+	}
+
+	s:STATE_LESSER_POLAND = {
+		region_state:POL = {
+			create_pop = { culture = polish religion = catholic size = 672000 }
+			create_pop = { culture = ukrainian religion = catholic size = 168000 }
+			create_pop = { culture = ashkenazi religion = jewish size = 147000 }
+			create_pop = { culture = russian religion = orthodox size = 63000 }
+		}
+	}
+
+	s:STATE_UUSIMAA = {
+		region_state:FIN = {
+			create_pop = { culture = swedish size = 103541 }
+			create_pop = { culture = finnish size = 446459 }
+		}
+	}
+
+	s:STATE_WEST_KARELIA = {
+		region_state:FIN = {
+			create_pop = { culture = finnish size = 222690 }
+			create_pop = { culture = finnish religion = orthodox size = 15060 }
+			create_pop = { culture = swedish size = 8750 }
+			create_pop = { culture = russian size = 3500 }
+		}
+	}
+
+	s:STATE_ALAND = {
+		region_state:FIN = {
+			create_pop = {
+				culture = swedish
+				size = 25800
+			}
+			create_pop = {
+				culture = finnish
+				size = 1200
+			}
+		}
+	}
+
+	s:STATE_OSTROBOTHNIA = {
+		region_state:FIN = {
+			create_pop = { culture = finnish size = 137555 }
+			create_pop = { culture = swedish size = 67445 }
+		}
+	}
+
+	s:STATE_OULU = {
+		region_state:FIN = {
+			create_pop = { culture = finnish size = 119040 }
+			create_pop = { culture = swedish size = 1280 }
+			create_pop = { culture = sami size = 7680 }
+		}
+	}
+
+	s:STATE_KUOPIO = {
+		region_state:FIN = {
+			create_pop = { culture = finnish size = 308828 }
+			create_pop = { culture = swedish size = 1172 }
+		}
+	}
+
+	s:STATE_KOLA = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 4435 }
+			create_pop = { culture = sami size = 1314 }
+			create_pop = { culture = finnish size = 822 }
+			create_pop = { culture = norwegian size = 141 }
+			create_pop = { culture = karelian size = 288 }
+		}
+	}
+
+	s:STATE_EAST_KARELIA = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 105195 }
+			create_pop = { culture = finnish size = 425 }
+			create_pop = { culture = karelian size = 74380 }
+		}
+	}
+
+	s:STATE_NENETSIA = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 6383 }
+			create_pop = { culture = ugrian religion = orthodox size = 12234 }
+			create_pop = { culture = ugrian size = 6383 }
+		}
+	}
+
+	s:STATE_ARKHANGELSK = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 250000 }
+		}
+	}
+
+	s:STATE_VOLOGDA = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 694509 }
+			create_pop = { culture = ugrian religion = orthodox size = 65491 }
+		}
+	}
+
+	s:STATE_BREST = {
+		region_state:RUS = {
+			create_pop = { culture = byelorussian religion = catholic size = 320616 }
+			create_pop = { culture = byelorussian size = 210760 }
+			create_pop = { culture = lithuanian size = 10915 }
+			create_pop = { culture = ukrainian religion = catholic size = 102584 }
+			create_pop = { culture = ukrainian size = 36043 }
+			create_pop = { culture = polish size = 23340 }
+			create_pop = { culture = ashkenazi size = 61594 }
+			create_pop = { culture = russian size = 34148 }
+		}
+	}
+
+	s:STATE_MINSK = {
+		region_state:RUS = {
+			create_pop = { culture = polish size = 31124 }
+			create_pop = { culture = byelorussian religion = catholic size = 303918 }
+			create_pop = { culture = byelorussian size = 288911 }
+			create_pop = { culture = ashkenazi size = 155586 }
+			create_pop = { culture = russian size = 40461 }
+		}
+	}
+
+	s:STATE_MOGILEV = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 24152 }
+			create_pop = { culture = byelorussian religion = catholic size = 252285 }
+			create_pop = { culture = byelorussian size = 282610 }
+			create_pop = { culture = ashkenazi size = 84462 }
+			create_pop = { culture = polish size = 6491 }
+		}
+	}
+
+	s:STATE_VITEBSK = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 47598 }
+			create_pop = { culture = byelorussian religion = catholic size = 249914 }
+			create_pop = { culture = byelorussian size = 83305 }
+			create_pop = { culture = ashkenazi size = 39737 }
+			create_pop = { culture = polish size = 6220 }
+			create_pop = { culture = latvian size = 3226 }
+		}
+	}
+
+	s:STATE_VOLHYNIA = {
+		region_state:RUS = {
+			create_pop = { culture = ukrainian religion = catholic size = 126661 }
+			create_pop = { culture = ukrainian size = 424039 }
+			create_pop = { culture = ashkenazi size = 98901 }
+			create_pop = { culture = polish size = 46453 }
+			create_pop = { culture = east_german size = 42707 }
+			create_pop = { culture = czech size = 10490 }
+			create_pop = { culture = russian size = 749 }
+		}
+	}
+
+	s:STATE_KIEV = {
+		region_state:RUS = {
+			create_pop = { culture = ukrainian religion = orthodox size = 2686000 }
+			create_pop = { culture = ashkenazi religion = jewish size = 493000 }
+			create_pop = { culture = polish religion = catholic size = 119000 }
+			create_pop = { culture = russian religion = orthodox size = 102000 }
+		}
+	}
+
+	s:STATE_CRIMEA = {
+		region_state:RUS = {
+			create_pop = { culture = crimean_tatar religion = sunni size = 257701 }
+			create_pop = { culture = russian religion = orthodox size = 13200 }
+			create_pop = { culture = ukrainian religion = orthodox size = 9300 }
+			create_pop = { culture = greek religion = orthodox size = 5786 }
+			create_pop = { culture = armenian religion = oriental_orthodox size = 4500 }
+			create_pop = { culture = sephardic religion = jewish size = 6000 }
+			create_pop = { culture = east_german religion = protestant size = 1510 }
+			create_pop = { culture = east_german religion = catholic size = 377 }
+			create_pop = { culture = north_italian religion = catholic pop_type = shopkeepers size = 427 }
+			create_pop = { culture = bulgarian religion = orthodox size = 1199 }
+		}
+	}
+
+	s:STATE_KHARKOV = {
+		region_state:RUS = {
+			create_pop = { culture = ukrainian size = 2648423 }
+			create_pop = { culture = ashkenazi size = 89553 }
+			create_pop = { culture = russian size = 282024 }
+		}
+	}
+
+	s:STATE_CHERSON = {
+		region_state:RUS = {
+			create_pop = { culture = ukrainian size = 641016 }
+			create_pop = { culture = russian size = 219588 }
+			create_pop = { culture = ashkenazi size = 93041 }
+			create_pop = { culture = romanian size = 42578 }
+			create_pop = { culture = east_german size = 35104 }
+			create_pop = { culture = polish size = 8673 }
+		}
+	}
+
+	s:STATE_CHERNIHIV = {
+		region_state:RUS = {
+			create_pop = { culture = ukrainian size = 973333 }
+			create_pop = { culture = ashkenazi size = 73293 }
+			create_pop = { culture = byelorussian size = 96747 }
+			create_pop = { culture = russian size = 316627 }
+		}
+	}
+
+	s:STATE_TAURIDA = {
+		region_state:RUS = {
+			create_pop = { culture = ukrainian size = 908655 }
+			create_pop = { culture = russian size = 281925 }
+			create_pop = { culture = ashkenazi size = 58254 }
+			create_pop = { culture = east_german size = 60335 }
+			create_pop = { culture = greek size = 21008 }
+			create_pop = { culture = bulgarian size = 19823 }
+		}
+	}
+
+	s:STATE_BESSARABIA = {
+		region_state:RUS = {
+			create_pop = { culture = romanian size = 323276 }
+			create_pop = { culture = ukrainian size = 86927 }
+			create_pop = { culture = russian size = 46361 }
+			create_pop = { culture = ashkenazi size = 57951 }
+			create_pop = { culture = bulgarian size = 30714 }
+			create_pop = { culture = east_german size = 17965 }
+			create_pop = { culture = turkish religion = orthodox size = 16806 }
+		}
+	}
+
+	s:STATE_NORTH_CAUCASUS = {
+		region_state:CHC = {
+			create_pop = { culture = russian size = 3308 }
+			create_pop = { culture = ukrainian size = 1291 }
+			create_pop = { culture = chechen size = 75227 }
+			create_pop = { culture = ossetian size = 7266 }
+			create_pop = { culture = caucasian_turk size = 2259 }
+			create_pop = { culture = circassian size = 815 }
+			create_pop = { culture = kazak size = 2486 }
+			create_pop = { culture = east_german size = 405 }
+			create_pop = { culture = dagestani size = 16943 }
+		}
+		region_state:RUS = {
+			create_pop = { culture = russian size = 21622 }
+			create_pop = { culture = ukrainian size = 8438 }
+			create_pop = { culture = chechen size = 43452 }
+			create_pop = { culture = ossetian size = 47495 }
+			create_pop = { culture = caucasian_turk size = 14767 }
+			create_pop = { culture = circassian size = 5327 }
+			create_pop = { culture = kazak size = 16248 }
+			create_pop = { culture = east_german size = 2651 }
+		}
+		region_state:CIR = {
+			create_pop = { culture = circassian size = 57149 }
+			create_pop = { culture = caucasian_turk size = 12851 }
+		}
+	}
+
+	s:STATE_ELIZAVETPOL = {
+		region_state:RUS = {
+			create_pop = { culture = azerbaijani size = 98410 }
+			create_pop = { culture = azerbaijani religion = sunni size = 59050 }
+			create_pop = { culture = kurdish size = 13956 }
+			create_pop = { culture = russian size = 3123 }
+			create_pop = { culture = armenian size = 99693 }
+			create_pop = { culture = east_german size = 731 }
+			create_pop = { culture = dagestani size = 5037 }
+		}
+	}
+
+	s:STATE_STAVROPOL = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 203572 }
+			create_pop = { culture = ukrainian size = 42857 }
+			create_pop = { culture = caucasian_turk size = 42857 }
+			create_pop = { culture = kalmyk size = 10714 }
+		}
+	}
+
+	s:STATE_KALMYKIA = {
+		region_state:RUS = {
+			create_pop = { culture = kalmyk size = 127674 }
+			create_pop = { culture = russian size = 2326 }
+		}
+	}
+
+	s:STATE_PSKOV = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 692784 }
+			create_pop = { culture = estonian size = 7322 }
+			create_pop = { culture = latvian size = 7241 }
+			create_pop = { culture = ashkenazi size = 4827 }
+			create_pop = { culture = polish size = 2925 }
+			create_pop = { culture = finnish size = 2560 }
+			create_pop = { culture = byelorussian size = 2341 }
+		}
+	}
+
+	s:STATE_YAROSLAVL = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 1974936 }
+			create_pop = { culture = ugrian size = 5064 }
+		}
+	}
+
+	s:STATE_KOSTROMA = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 1080000 }
+		}
+	}
+
+	s:STATE_RYAZAN = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 1272327 }
+			create_pop = { culture = tatar size = 7673 }
+		}
+	}
+
+	s:STATE_TAMBOV = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 2415690 }
+			create_pop = { culture = mordvin size = 221036 }
+			create_pop = { culture = tatar size = 43274 }
+		}
+	}
+
+	s:STATE_NIZHNY_NOVGOROD = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 1466264 }
+			create_pop = { culture = chuvash size = 34994 }
+			create_pop = { culture = mordvin size = 59550 }
+			create_pop = { culture = tatar size = 59192 }
+		}
+	}
+
+	s:STATE_CHUVASHIA = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 181659 }
+			create_pop = { culture = chuvash size = 250884 }
+			create_pop = { culture = mari size = 91745 }
+			create_pop = { culture = mordvin size = 17912 }
+			create_pop = { culture = tatar size = 37800 }
+		}
+	}
+
+	s:STATE_VYATKA = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 1246200 }
+			create_pop = { culture = udmurt size = 217000 }
+			create_pop = { culture = mari size = 24800 }
+			create_pop = { culture = tatar size = 62000 }
+		}
+	}
+
+	s:STATE_UFA = {
+		region_state:RUS = {
+			create_pop = { culture = bashkir size = 152827 }
+			create_pop = { culture = russian size = 163743 }
+			create_pop = { culture = tatar size = 174659 }
+			create_pop = { culture = mari size = 36023 }
+			create_pop = { culture = udmurt size = 13099 }
+			create_pop = { culture = chuvash size = 12008 }
+			create_pop = { culture = mordvin size = 7641 }
+		}
+	}
+
+	s:STATE_ALTAI = {
+		region_state:ILI = {
+			create_pop = { culture = mongol religion = gelugpa size = 26000 }
+			create_pop = { culture = tuvan religion = gelugpa size = 8000 }
+			create_pop = { culture = russian religion = orthodox pop_type = shopkeepers size = 4000 }
+			create_pop = { culture = han religion = confucian size = 2000 }
+		}
+	}
+}

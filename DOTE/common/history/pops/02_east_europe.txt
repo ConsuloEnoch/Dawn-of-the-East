@@ -1,0 +1,308 @@
+﻿POPS = {
+	s:STATE_INGRIA = {
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 876750 }
+			create_pop = { culture = finnish religion = protestant size = 68250 }
+			create_pop = { culture = east_german religion = protestant size = 42000 }
+			create_pop = { culture = estonian religion = protestant size = 31500 }
+			create_pop = { culture = polish religion = catholic size = 31500 }
+		}
+	}
+	s:STATE_MOSCOW = {
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 1325700 }
+			create_pop = { culture = east_german religion = protestant size = 24300 }
+		}
+	}
+	s:STATE_ORYOL = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 1361002 }
+			create_pop = { culture = ashkenazi size = 13747 }
+			create_pop = { culture = ukrainian size = 5251 }
+		}
+	}
+	s:STATE_TULA = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 2049700 }
+			create_pop = { culture = ashkenazi size = 10300 }
+		}
+	}
+	s:STATE_SMOLENSK = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 968580 }
+			create_pop = { culture = ashkenazi size = 7402 }
+			create_pop = { culture = polish size = 4230 }
+			create_pop = { culture = byelorussian size = 69788 }
+		}
+	}
+	s:STATE_TVER = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 1175156 }
+			create_pop = { culture = karelian size = 84844 }
+		}
+	}
+	s:STATE_KURSK = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 1532173 }
+			create_pop = { culture = ukrainian size = 687827 }
+		}
+	}
+	s:STATE_NOVGOROD = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 820930 }
+			create_pop = { culture = east_german size = 6721 }
+			create_pop = { culture = karelian size = 3361 }
+			create_pop = { culture = ugrian religion = orthodox size = 5628 }
+			create_pop = { culture = latvian size = 3360 }
+		}
+	}
+	s:STATE_ROSTOV = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 460223 }
+			create_pop = { culture = ukrainian size = 193597 }
+			create_pop = { culture = east_german size = 9645 }
+			create_pop = { culture = kalmyk size = 8956 }
+			create_pop = { culture = armenian size = 7579 }
+		}
+	}
+	s:STATE_PERM = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 738260 }
+			create_pop = { culture = ugrian size = 5410 }
+			create_pop = { culture = tatar size = 31378 }
+			create_pop = { culture = bashkir size = 40033 }
+			create_pop = { culture = ugrian religion = orthodox size = 50853 }
+			create_pop = { culture = mari size = 8656 }
+			create_pop = { culture = udmurt size = 5410 }
+		}
+	}
+	s:STATE_LOWER_SILESIA = {
+		region_state:PRU = {
+			create_pop = { culture = north_german religion = catholic size = 252032 }
+			create_pop = { culture = north_german size = 1428184 }
+			create_pop = { culture = ashkenazi size = 45422 }
+			create_pop = { culture = polish size = 102433 }
+			create_pop = { culture = polish religion = protestant size = 5391 }
+			create_pop = { culture = czech religion = catholic size = 7879 }
+			create_pop = { culture = czech religion = protestant size = 2626 }
+			create_pop = { culture = sorb religion = catholic size = 7603 }
+			create_pop = { culture = sorb religion = protestant size = 68430 }
+		}
+	}
+	s:STATE_UPPER_SILESIA = {
+		region_state:PRU = {
+			create_pop = { culture = north_german religion = catholic size = 160691 }
+			create_pop = { culture = north_german size = 131475 }
+			create_pop = { culture = ashkenazi size = 13406 }
+			create_pop = { culture = polish size = 411067 }
+			create_pop = { culture = polish religion = protestant size = 21635 }
+			create_pop = { culture = czech religion = catholic size = 8208 }
+			create_pop = { culture = czech religion = protestant size = 3518 }
+		}
+	}
+	s:STATE_WEST_PRUSSIA = {
+		region_state:PRU = {
+			create_pop = { culture = north_german pop_type = aristocrats size = 2008 }
+			create_pop = { culture = polish pop_type = aristocrats size = 5019 }
+			create_pop = { culture = north_german size = 454101 }
+			create_pop = { culture = ashkenazi size = 2208 }
+			create_pop = { culture = polish religion = protestant size = 144541 }
+			create_pop = { culture = polish size = 184089 }
+			create_pop = { culture = north_german religion = catholic size = 8034 }
+		}
+	}
+	s:STATE_EAST_PRUSSIA = {
+		region_state:PRU = {
+			create_pop = { culture = north_german pop_type = aristocrats size = 5001 }
+			create_pop = { culture = polish religion = protestant pop_type = aristocrats size = 2001 }
+			create_pop = { culture = north_german size = 625947 }
+			create_pop = { culture = ashkenazi size = 2601 }
+			create_pop = { culture = lithuanian religion = protestant size = 117224 }
+			create_pop = { culture = north_german religion = catholic size = 81220 }
+			create_pop = { culture = polish religion = protestant size = 26006 }
+		}
+	}
+	s:STATE_POSEN = {
+		region_state:PRU = {
+			create_pop = { culture = polish religion = catholic size = 942000 }
+			create_pop = { culture = north_german religion = protestant size = 533800 }
+			create_pop = { culture = ashkenazi religion = jewish size = 94200 }
+		}
+	}
+	s:STATE_WEST_GALICIA = {
+		region_state:AUS = {
+			create_pop = { culture = ashkenazi pop_type = shopkeepers size = 501 }
+			create_pop = { culture = ashkenazi pop_type = clerks size = 2004 }
+			create_pop = { culture = ashkenazi pop_type = laborers size = 5010 }
+			create_pop = { culture = polish size = 1743386 }
+			create_pop = { culture = south_german size = 19988 }
+			create_pop = { culture = south_german religion = protestant size = 8066 }
+			create_pop = { culture = ukrainian religion = catholic size = 152295 }
+			create_pop = { culture = ashkenazi size = 128750 }
+		}
+		region_state:KRA = {
+			create_pop = { culture = ashkenazi pop_type = shopkeepers size = 16399 }
+			create_pop = { culture = ashkenazi pop_type = clerks size = 2050 }
+			create_pop = { culture = polish size = 176698 }
+			create_pop = { culture = south_german size = 4100 }
+			create_pop = { culture = ashkenazi size = 14354 }
+			create_pop = { culture = ukrainian religion = catholic size = 16399 }
+		}
+	}
+	s:STATE_EAST_GALICIA = {
+		region_state:AUS = {
+			create_pop = { culture = polish pop_type = aristocrats size = 20045 }
+			create_pop = { culture = ukrainian religion = catholic pop_type = aristocrats size = 6013 }
+			create_pop = { culture = ashkenazi pop_type = shopkeepers size = 501 }
+			create_pop = { culture = ashkenazi pop_type = clerks size = 1002 }
+			create_pop = { culture = ashkenazi pop_type = laborers size = 30068 }
+			create_pop = { culture = polish size = 814633 }
+			create_pop = { culture = ukrainian religion = catholic size = 1547285 }
+			create_pop = { culture = ukrainian religion = orthodox size = 434 }
+			create_pop = { culture = south_german religion = protestant size = 23101 }
+			create_pop = { culture = armenian religion = catholic size = 2312 }
+			create_pop = { culture = armenian size = 73 }
+			create_pop = { culture = ashkenazi size = 14533 }
+		}
+	}
+	s:STATE_CENTRAL_HUNGARY = {
+		region_state:HUN = {
+			create_pop = { culture = hungarian pop_type = aristocrats size = 18000 }
+			create_pop = { culture = south_german pop_type = aristocrats size = 4000 }
+			create_pop = { culture = hungarian religion = protestant size = 927409 }
+			create_pop = { culture = south_german size = 145598 }
+			create_pop = { culture = hungarian religion = jewish size = 71997 }
+			create_pop = { culture = slovak size = 31996 }
+		}
+	}
+	s:STATE_BEKES = {
+		region_state:HUN = {
+			create_pop = { culture = hungarian pop_type = aristocrats size = 11996 }
+			create_pop = { culture = romanian pop_type = aristocrats size = 1999 }
+			create_pop = { culture = hungarian size = 176235 }
+			create_pop = { culture = ashkenazi size = 19990 }
+			create_pop = { culture = hungarian religion = protestant size = 287907 }
+			create_pop = { culture = south_german size = 144749 }
+			create_pop = { culture = romanian size = 728165 }
+			create_pop = { culture = serb size = 116966 }
+			create_pop = { culture = croat size = 19994 }
+			create_pop = { culture = hungarian religion = jewish size = 15999 }
+		}
+	}
+	s:STATE_TRANSDANUBIA = {
+		region_state:HUN = {
+			create_pop = { culture = hungarian pop_type = aristocrats size = 18004 }
+			create_pop = { culture = south_german pop_type = aristocrats size = 4001 }
+			create_pop = { culture = hungarian size = 1358089 }
+			create_pop = { culture = croat size = 60013 }
+			create_pop = { culture = hungarian religion = protestant size = 316468 }
+			create_pop = { culture = south_german size = 375285 }
+			create_pop = { culture = south_german religion = protestant size = 1100 }
+			create_pop = { culture = slovak size = 128027 }
+			create_pop = { culture = hungarian religion = jewish size = 36004 }
+			create_pop = { culture = slovene size = 60009 }
+		}
+	}
+	s:STATE_DELVIDEK = {
+		region_state:HUN = {
+			create_pop = { culture = south_german size = 197098 }
+			create_pop = { culture = hungarian size = 159917 }
+			create_pop = { culture = slovak size = 39979 }
+			create_pop = { culture = serb size = 284048 }
+			create_pop = { culture = croat size = 35981 }
+			create_pop = { culture = romanian size = 43977 }
+		}
+	}
+	s:STATE_BANAT = {
+		region_state:HUN = {
+			create_pop = { culture = south_german size = 312729 }
+			create_pop = { culture = romanian size = 444747 }
+			create_pop = { culture = hungarian size = 57244 }
+			create_pop = { culture = croat size = 62314 }
+			create_pop = { culture = hungarian religion = jewish size = 732 }
+			create_pop = { culture = ashkenazi size = 1933 }
+			create_pop = { culture = serb size = 245326 }
+			create_pop = { culture = hungarian religion = protestant size = 64975 }
+		}
+	}
+	s:STATE_SLOVAKIA = {
+		region_state:HUN = {
+			create_pop = { culture = hungarian religion = catholic pop_type = aristocrats size = 15003 }
+			create_pop = { culture = slovak religion = catholic pop_type = aristocrats size = 2000 }
+			create_pop = { culture = south_german pop_type = aristocrats size = 3001 }
+			create_pop = { culture = slovak religion = catholic size = 1090262 }
+			create_pop = { culture = slovak religion = protestant size = 273067 }
+			create_pop = { culture = hungarian religion = catholic size = 186078 }
+			create_pop = { culture = hungarian religion = protestant size = 126328 }
+			create_pop = { culture = south_german religion = catholic size = 123056 }
+			create_pop = { culture = south_german religion = protestant size = 84037 }
+			create_pop = { culture = ashkenazi size = 105093 }
+			create_pop = { culture = polish size = 12023 }
+			create_pop = { culture = ukrainian size = 22039 }
+			create_pop = { culture = ukrainian religion = catholic size = 5013 }
+		}
+	}
+	s:STATE_RUTHENIA = {
+		region_state:HUN = {
+			create_pop = { culture = ukrainian size = 101989 }
+			create_pop = { culture = ukrainian religion = catholic size = 67992 }
+			create_pop = { culture = slovak religion = protestant size = 1266 }
+			create_pop = { culture = slovak religion = catholic size = 5066 }
+			create_pop = { culture = south_german religion = catholic size = 8009 }
+			create_pop = { culture = south_german religion = protestant size = 5340 }
+			create_pop = { culture = hungarian religion = catholic pop_type = aristocrats size = 2799 }
+			create_pop = { culture = hungarian religion = catholic size = 48679 }
+			create_pop = { culture = hungarian religion = protestant size = 47480 }
+			create_pop = { culture = romanian size = 12290 }
+			create_pop = { culture = ashkenazi size = 40669 }
+			create_pop = { culture = polish size = 421 }
+		}
+	}
+	s:STATE_SOUTHERN_TRANSYLVANIA = {
+		region_state:TRS = {
+			create_pop = { culture = hungarian religion = protestant size = 99041 }
+			create_pop = { culture = szekely religion = protestant size = 33014 }
+			create_pop = { culture = hungarian size = 45020 }
+			create_pop = { culture = szekely size = 15007 }
+			create_pop = { culture = romanian size = 732282 }
+			create_pop = { culture = south_german religion = catholic size = 12005 }
+			create_pop = { culture = ashkenazi size = 32813 }
+			create_pop = { culture = south_german religion = protestant size = 77818 }
+		}
+	}
+	s:STATE_NORTHERN_TRANSYLVANIA = {
+		region_state:TRS = {
+			create_pop = { culture = hungarian religion = protestant size = 188796 }
+			create_pop = { culture = szekely religion = protestant size = 97258 }
+			create_pop = { culture = romanian size = 388073 }
+			create_pop = { culture = south_german religion = catholic size = 3009 }
+			create_pop = { culture = south_german religion = protestant size = 164031 }
+			create_pop = { culture = hungarian size = 93738 }
+			create_pop = { culture = szekely size = 48289 }
+			create_pop = { culture = ashkenazi size = 32806 }
+		}
+	}
+	s:STATE_BUKOVINA = {
+		region_state:AUS = {
+			create_pop = { culture = polish size = 19878 }
+			create_pop = { culture = romanian size = 143068 }
+			create_pop = { culture = ashkenazi size = 19875 }
+			create_pop = { culture = szekely size = 9947 }
+			create_pop = { culture = hungarian size = 1973 }
+			create_pop = { culture = ukrainian size = 143466 }
+			create_pop = { culture = south_german size = 31793 }
+		}
+	}
+	s:STATE_MOLDAVIA = {
+		region_state:MOL = {
+			create_pop = { culture = romanian size = 1243006 }
+			create_pop = { culture = romanian pop_type = slaves size = 116994 }
+		}
+	}
+	s:STATE_WALLACHIA = {
+		region_state:WAL = {
+			create_pop = { culture = romanian size = 2109709 }
+			create_pop = { culture = romanian pop_type = slaves size = 120291 }
+		}
+	}
+}

@@ -1,0 +1,483 @@
+﻿POPS = {
+	s:STATE_LOMBARDY = {
+		region_state:SAR = {
+			create_pop = { culture = north_italian religion = catholic size = 2340000 }
+			create_pop = { culture = south_german religion = catholic size = 36000 }
+			create_pop = { culture = ashkenazi religion = jewish size = 24000 }
+		}
+	}
+	s:STATE_PIEDMONT = {
+		region_state:SAR = {
+			create_pop = { culture = north_italian size = 2382571 }
+			create_pop = { culture = french size = 94607 }
+			create_pop = { culture = north_italian religion = jewish size = 2822 }
+		}
+	}
+	s:STATE_SARDINIA = {
+		region_state:SAR = {
+			create_pop = { culture = south_italian size = 530000 }
+		}
+	}
+	s:STATE_MALTA = {
+		region_state:GBR = {
+			create_pop = { culture = maltese size = 117208 }
+			create_pop = { culture = british size = 2792 }
+		}
+	}
+	s:STATE_UMBRIA = {
+		region_state:SAR = {
+			create_pop = { culture = south_italian size = 450000 }
+		}
+	}
+	s:STATE_CORSICA = {
+		region_state:FRA = {
+			create_pop = { culture = corsican size = 192475 }
+			create_pop = { culture = north_italian size = 507 }
+			create_pop = { culture = french size = 16893 }
+			create_pop = { culture = corsican religion = protestant size = 125 }
+		}
+	}
+	s:STATE_CAMPANIA = {
+		region_state:SIC = {
+			create_pop = { culture = south_italian size = 2557000 }
+		}
+	}
+	s:STATE_CALABRIA = {
+		region_state:SIC = {
+			create_pop = { culture = south_italian size = 883000 }
+		}
+	}
+	s:STATE_APULIA = {
+		region_state:SIC = {
+			create_pop = { culture = south_italian size = 1284000 }
+		}
+	}
+	s:STATE_ABRUZZO = {
+		region_state:SIC = {
+			create_pop = { culture = south_italian size = 660000 }
+		}
+	}
+	s:STATE_SAVOY = {
+		region_state:SAR = {
+			create_pop = { culture = french size = 92267 }
+			create_pop = { culture = francoprovencal size = 196069 }
+			create_pop = { culture = north_italian size = 181664 }
+		}
+	}
+	s:STATE_EMILIA = {
+		region_state:SAR = {
+			create_pop = { culture = north_italian size = 1240000 }
+		}
+	}
+	s:STATE_TUSCANY = {
+		region_state:SAR = {
+			create_pop = { culture = north_italian size = 1642929 }
+			create_pop = { culture = north_italian religion = jewish size = 7071 }
+		}
+	}
+	s:STATE_ROMAGNA = {
+		region_state:SAR = {
+			create_pop = { culture = north_italian size = 810000 }
+		}
+	}
+	s:STATE_LAZIO = {
+		region_state:PAP = {
+			create_pop = { culture = south_italian size = 1334402 }
+			create_pop = { culture = south_italian religion = jewish size = 5598 }
+		}
+	}
+	s:STATE_VENETIA = {
+		region_state:AUS = {
+			create_pop = { culture = north_italian size = 1857997 }
+			create_pop = { culture = north_italian religion = jewish size = 2003 }
+		}
+	}
+	s:STATE_SICILY = {
+		region_state:SIC = {
+			create_pop = { culture = south_italian size = 1648000 }
+		}
+	}
+	# Spanish numbers are based off slightly upscaled numbers from the census of 1833, assuming a 0.3% growth rate
+	s:STATE_NEW_CASTILE = {
+		region_state:SPA = {
+			create_pop = { culture = spanish size = 1579000 }
+		}
+	}
+	s:STATE_GALICIA = {
+		region_state:SPA = {
+			create_pop = { culture = galician size = 1331247 }
+			create_pop = { culture = spanish size = 133654 }
+			create_pop = { culture = asturleonese size = 20099 }
+		}
+	}
+	s:STATE_ASTURIAS = {
+		region_state:SPA = {
+			create_pop = { culture = asturleonese size = 364801 }
+			create_pop = { culture = spanish size = 36159 }
+			create_pop = { culture = galician size = 38040 }
+		}
+	}
+	s:STATE_OLD_CASTILE = {
+		region_state:SPA = {
+			create_pop = { culture = spanish size = 1253962 }
+			create_pop = { culture = asturleonese size = 20038 }
+		}
+	}
+	s:STATE_BASQUE_COUNTRY = {
+		region_state:SPA = {
+			create_pop = { culture = spanish size = 229817 }
+			create_pop = { culture = basque size = 295183 }
+		}
+	}
+	s:STATE_ARAGON = {
+		region_state:SPA = {
+			create_pop = { culture = spanish size = 489819 }
+			create_pop = { culture = catalan size = 30215 }
+			create_pop = { culture = aragonese size = 214966 }
+		}
+	}
+	s:STATE_CATALONIA = {
+		region_state:SPA = {
+			create_pop = { culture = catalan size = 1000020 }
+			create_pop = { culture = spanish size = 49980 }
+		}
+	}
+	s:STATE_BALEARIC_ISLANDS = {
+		region_state:SPA = {
+			create_pop = { culture = catalan size = 210922 }
+			create_pop = { culture = spanish size = 20078 }
+		}
+	}
+	s:STATE_LOWER_ANDALUSIA = {
+		region_state:SPA = {
+			create_pop = { culture = spanish size = 1216000 }
+		}
+	}
+	s:STATE_UPPER_ANDALUSIA = {
+		region_state:SPA = {
+			create_pop = { culture = spanish size = 1188000 }
+		}
+		region_state:GBR = {
+			create_pop = { culture = british size = 4908 }
+			create_pop = { culture = spanish size = 3275 }
+			create_pop = { culture = north_italian size = 2405 }
+			create_pop = { culture = sephardic size = 2442 }
+			create_pop = { culture = portuguese size = 1524 }
+			create_pop = { culture = maltese size = 446 }
+		}
+	}
+	s:STATE_EXTREMADURA = {
+		region_state:SPA = {
+			create_pop = { culture = spanish size = 507840 }
+			create_pop = { culture = asturleonese size = 44160 }
+		}
+	}
+	s:STATE_VALENCIA = {
+		region_state:SPA = {
+			create_pop = { culture = catalan size = 764852 }
+			create_pop = { culture = spanish size = 201148 }
+		}
+	}
+	s:STATE_MURCIA = {
+		region_state:SPA = {
+			create_pop = { culture = spanish size = 463904 }
+			create_pop = { culture = catalan size = 10096 }
+		}
+	}
+	s:STATE_LEON = {
+		region_state:SPA = {
+			create_pop = { culture = spanish size = 260056 }
+			create_pop = { culture = asturleonese size = 372940 }
+			create_pop = { culture = galician size = 10004 }
+		}
+	}
+	s:STATE_CANARY_ISLANDS = {
+		region_state:SPA = {
+			create_pop = { culture = spanish size = 231000 }
+		}
+	}
+	s:STATE_BEIRA = {
+		region_state:POR = {
+			create_pop = { culture = portuguese size = 1106000 }
+		}
+	}
+	s:STATE_ESTREMADURA = {
+		region_state:POR = {
+			create_pop = { culture = portuguese size = 791000 }
+		}
+	}
+	s:STATE_ALENTEJO = {
+		region_state:POR = {
+			create_pop = { culture = portuguese size = 457000 }
+		}
+	}
+	s:STATE_ENTRE_DOURO_E_MINHO = {
+		region_state:POR = {
+			create_pop = { culture = portuguese size = 1194769 }
+			create_pop = { culture = asturleonese size = 8231 }
+		}
+	}
+	s:STATE_CAPE_VERDE = {
+		region_state:POR = {
+			# ~80k estimated population in 1841
+			create_pop = {
+				culture = portuguese
+				pop_type = aristocrats
+				size = 600
+			}
+			create_pop = {
+				culture = portuguese
+				size = 1192
+			}
+			create_pop = {
+				culture = afro_brazilian
+				size = 65015
+			}
+			create_pop = {
+				culture = afro_brazilian
+				pop_type = slaves
+				size = 12012
+			}
+		}
+	}
+
+	s:STATE_MADEIRA = {
+		region_state:POR = {
+			create_pop = { culture = portuguese size = 110000 }
+		}
+	}
+	s:STATE_AZORES = {
+		region_state:POR = {
+			create_pop = { culture = portuguese size = 211000 }
+		}
+	}
+	s:STATE_EASTERN_THRACE = {
+		region_state:TUR = {
+			create_pop = { culture = turkish religion = sunni size = 712800 }
+			create_pop = { culture = greek religion = orthodox size = 356400 }
+			create_pop = { culture = armenian religion = oriental_orthodox size = 105600 }
+			create_pop = { culture = bulgarian religion = orthodox size = 79200 }
+			create_pop = { culture = sephardic religion = jewish size = 52800 }
+			create_pop = { culture = lacustrine_bantu religion = sunni pop_type = slaves size = 13200 }
+		}
+	}
+	s:STATE_DOBRUDJA = {
+		region_state:TUR = {
+			create_pop = { culture = turkish size = 58548 }
+			create_pop = { culture = ukrainian size = 2975 }
+			create_pop = { culture = bulgarian size = 89248 }
+			create_pop = { culture = greek size = 3867 }
+			create_pop = { culture = romanian size = 75362 }
+		}
+		region_state:RUS = {
+			create_pop = { culture = turkish size = 2600 }
+			create_pop = { culture = ukrainian size = 9141 }
+			create_pop = { culture = bulgarian size = 2031 }
+			create_pop = { culture = greek size = 102 }
+			create_pop = { culture = romanian size = 8126 }
+		}
+	}
+	s:STATE_ALBANIA = {
+		region_state:TUR = {
+			create_pop = { culture = albanian size = 938621 }
+			create_pop = { culture = greek size = 37365 }
+			create_pop = { culture = albanian religion = catholic size = 118821 }
+			create_pop = { culture = albanian religion = orthodox size = 85193 }
+		}
+	}
+	s:STATE_BOSNIA = {
+		region_state:TUR = {
+			create_pop = { culture = bosniak size = 299794 }
+			create_pop = { culture = sephardic size = 3142 }
+			create_pop = { culture = serb size = 366154 }
+			create_pop = { culture = croat size = 180910 }
+		}
+	}
+	s:STATE_NORTHERN_THRACE = {
+		region_state:TUR = {
+			create_pop = { culture = turkish size = 262643 }
+			create_pop = { culture = bulgarian size = 478009 }
+			create_pop = { culture = greek size = 38429 }
+			create_pop = { culture = bulgarian religion = sunni size = 34198 }
+			create_pop = { culture = sephardic size = 6721 }
+		}
+	}
+	s:STATE_BULGARIA = {
+		region_state:TUR = {
+			create_pop = { culture = turkish size = 206937 }
+			create_pop = { culture = bulgarian size = 649125 }
+			create_pop = { culture = sephardic size = 3938 }
+		}
+	}
+	s:STATE_SLOVENIA = {
+		region_state:AUS = {
+			create_pop = { culture = slovene size = 468427 }
+			create_pop = { culture = south_german size = 21573 }
+		}
+	}
+	s:STATE_DALMATIA = {
+		region_state:AUS = {
+			create_pop = { culture = croat size = 299443 }
+			create_pop = { culture = serb size = 80442 }
+			create_pop = { culture = north_italian size = 20115 }
+		}
+	}
+	s:STATE_CROATIA = {
+		region_state:CRO = {
+			create_pop = { culture = croat size = 563598 }
+			create_pop = { culture = czech religion = catholic size = 20004 }
+			create_pop = { culture = hungarian size = 28000 }
+			create_pop = { culture = south_german size = 40396 }
+			create_pop = { culture = serb size = 176002 }
+		}
+	}
+	s:STATE_SLAVONIA = {
+		region_state:CRO = {
+			create_pop = { culture = croat size = 281872 }
+			create_pop = { culture = serb size = 48010 }
+			create_pop = { culture = hungarian size = 15990 }
+			create_pop = { culture = south_german size = 20128 }
+		}
+	}
+	s:STATE_ISTRIA = {
+		region_state:AUS = {
+			create_pop = { culture = north_italian size = 197772 }
+			create_pop = { culture = hungarian size = 3999 }
+			create_pop = { culture = slovene size = 344455 }
+			create_pop = { culture = south_german size = 9791 }
+			create_pop = { culture = croat size = 123983 }
+		}
+	}
+	# Inceased based on research into the area
+	s:STATE_MONTENEGRO = {
+		region_state:TUR = {
+			create_pop = { culture = bosniak size = 23061 }
+			create_pop = { culture = serb size = 123278 }
+			create_pop = { culture = albanian size = 23661 }
+		}
+		region_state:MON = {
+			create_pop = { culture = serb size = 114020 }
+			create_pop = { culture = albanian size = 2193 }
+			create_pop = { culture = bosniak size = 3787 }
+		}
+		region_state:AUS = {
+			create_pop = { culture = serb size = 15850 }
+			create_pop = { culture = croat size = 5324 }
+			create_pop = { culture = north_italian size = 1296 }
+			create_pop = { culture = south_german size = 530 }
+		}
+	}
+	s:STATE_WESTERN_SERBIA = {
+		region_state:SER = {
+			create_pop = { culture = serb size = 438061 }
+			create_pop = { culture = albanian size = 1024 }
+			create_pop = { culture = sephardic size = 915 }
+		}
+		region_state:TUR = {
+			create_pop = { culture = bosniak size = 36637 }
+			create_pop = { culture = albanian size = 10278 }
+			create_pop = { culture = turkish size = 3256 }
+			create_pop = { culture = serb size = 23503 }
+			create_pop = { culture = romanian size = 1222 }
+			create_pop = { culture = sephardic size = 104 }
+		}
+	}
+	s:STATE_EASTERN_SERBIA = {
+		region_state:TUR = {
+			create_pop = { culture = serb size = 172332 }
+			create_pop = { culture = albanian size = 43084 }
+			create_pop = { culture = turkish size = 28722 }
+			create_pop = { culture = romanian size = 5744 }
+			create_pop = { culture = sephardic size = 118 }
+		}
+		region_state:SER = {
+			create_pop = { culture = serb size = 202574 }
+			create_pop = { culture = romanian size = 75205 }
+			create_pop = { culture = albanian size = 2021 }
+			create_pop = { culture = sephardic size = 200 }
+		}
+	}
+	s:STATE_KOSOVO = {
+		region_state:TUR = {
+			create_pop = { culture = albanian size = 162204 }
+			create_pop = { culture = albanian religion = catholic size = 22347 }
+			create_pop = { culture = serb size = 82563 }
+			create_pop = { culture = turkish size = 20415 }
+			create_pop = { culture = bosniak size = 7684 }
+			create_pop = { culture = romanian size = 4787 }
+		}
+	}
+	s:STATE_CRETE = {
+		region_state:EGY = {
+			create_pop = { culture = turkish size = 59995 }
+			create_pop = { culture = greek size = 80005 }
+		}
+	}
+	s:STATE_WEST_AEGEAN_ISLANDS = {
+		region_state:GRE = {
+			create_pop = { culture = greek size = 80000 }
+		}
+	}
+
+	s:STATE_EAST_AEGEAN_ISLANDS = {
+		region_state:TUR = {
+			create_pop = { culture = turkish size = 9089 }
+			create_pop = { culture = sephardic size = 2018 }
+			create_pop = { culture = greek size = 83893 }
+		}
+	}
+	s:STATE_ATTICA = {
+		region_state:GRE = {
+			create_pop = { culture = greek size = 590000 }
+		}
+	}
+	s:STATE_THESSALIA = {
+		region_state:TUR = {
+			create_pop = { culture = turkish size = 70694 }
+			create_pop = { culture = albanian size = 11132 }
+			create_pop = { culture = greek size = 868179 }
+			create_pop = { culture = sephardic size = 3521 }
+			create_pop = { culture = albanian religion = orthodox size = 96474 }
+		}
+	}
+	s:STATE_SKOPIA = {
+		region_state:TUR = {
+			create_pop = { culture = turkish size = 153690 }
+			create_pop = { culture = sephardic size = 7813 }
+			create_pop = { culture = bulgarian size = 375197 }
+			create_pop = { culture = greek size = 89891 }
+			create_pop = { culture = albanian size = 93409 }
+		}
+	}
+	s:STATE_MACEDONIA = {
+		region_state:TUR = {
+			create_pop = { culture = turkish size = 84734 }
+			create_pop = { culture = greek size = 278410 }
+			create_pop = { culture = bulgarian size = 28244 }
+			create_pop = { culture = sephardic size = 57704 }
+			create_pop = { culture = circassian pop_type = slaves size = 202 }
+			create_pop = { culture = lacustrine_bantu pop_type = slaves size = 706 }
+		}
+	}
+	s:STATE_WESTERN_THRACE = {
+		region_state:TUR = {
+			create_pop = { culture = turkish size = 262577 }
+			create_pop = { culture = greek size = 359264 }
+			create_pop = { culture = bulgarian size = 76439 }
+			create_pop = { culture = circassian pop_type = slaves size = 287 }
+			create_pop = { culture = lacustrine_bantu pop_type = slaves size = 1433 }
+		}
+	}
+	s:STATE_IONIAN_ISLANDS = {
+		region_state:ION = {
+			create_pop = { culture = greek size = 187967 }
+			create_pop = { culture = british size = 16 }
+			create_pop = { culture = sephardic size = 2017 }
+		}
+	}
+	s:STATE_PELOPONNESE = {
+		region_state:GRE = {
+			create_pop = { culture = greek size = 210000 }
+		}
+	}
+}

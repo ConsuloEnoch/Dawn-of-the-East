@@ -1,9 +1,10 @@
 {
-  "name": "日出东方 · Dawn of the East 0.0.1",
+  "name": "日出东方 · Dawn of the East 0.1.3",
   "id": "local.dote.main",
-  "version": "0.0.1",
+  "version": "0.1.3",
   "supported_game_version": "1.15.*",
   "game_id": "victoria3",
+  "short_description": "日出东方 1836 年开局",
   "tags": [],
   "relationships": [],
   "game_custom_data": {

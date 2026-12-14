@@ -1,0 +1,55 @@
+﻿MILITARY_DEPLOYMENTS = {
+	c:MEX ?= {
+		random_scope_general = {
+			limit = {
+				has_variable = is_santa_anna
+			}
+
+			commander_military_formation ?= {
+				fully_mobilize_army = yes
+				teleport_to_front = p:xA3A810.front
+			}
+		}
+	}
+
+	c:TEX ?= {
+		random_scope_general = {
+			limit = {
+				has_template = TEX_William_Travis
+			}
+
+			commander_military_formation ?= {
+				fully_mobilize_army = yes
+				teleport_to_front = p:xC369DB.front
+			}
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	c:TRI ?= {
+		every_military_formation = {
+			limit = {
+				is_army = yes
+			}
+			fully_mobilize_army = yes
+		}
+	}
+	c:FZN ?= {
+		every_military_formation = {
+			fully_mobilize_army = yes
+		}
+	}
+}

@@ -1,32 +1,36 @@
 ﻿MIG = {
-    color = { 133 151 221 }
+    color = { 33 69 189 }
     country_type = recognized
     tier = empire
     cultures = { han }
+    religion = confucian
     capital = STATE_NANJING
 }
 
 QNG = {
-    color = { 235 196 95 }
+    color = { 229 229 67 }
     country_type = recognized
     tier = empire
     cultures = { manchu han }
+    religion = confucian
     capital = STATE_BEIJING
 }
 
 SCP = {
     color = { 87 141 124 }
-    country_type = unrecognized
-    tier = kingdom
+    country_type = recognized
+    tier = principality
     cultures = { han }
+    religion = confucian
     capital = STATE_SICHUAN
 }
 
 NAN = {
-    color = { 197 93 69 }
+    color = { 54 225 196 }
     country_type = recognized
     tier = kingdom
     cultures = { han yue min }
+    religion = confucian
     capital = STATE_WEST_JAVA
 }
 
@@ -34,7 +38,8 @@ ILI = {
     color = { 175 133 93 }
     country_type = unrecognized
     tier = principality
-    cultures = { manchu uighur }
-    capital = STATE_JETISY
+    cultures = { manchu uighur han }
+    religion = confucian
+    capital = STATE_DZUNGARIA
 }
 

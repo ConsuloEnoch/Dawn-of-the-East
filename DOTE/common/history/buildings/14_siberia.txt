@@ -1,0 +1,327 @@
+﻿BUILDINGS={
+	s:STATE_URAL = {
+		region_state:RUS = {
+		establish_cossack_host = yes
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
+			}
+			create_building = {
+				building = "building_iron_mine"
+				add_ownership = { country = { country = "c:RUS" levels = 3 } building = { type = "building_manor_house" country = "c:RUS" levels = 2 region = "STATE_URAL" } }
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building = {
+				building = "building_copper_mine"
+				add_ownership = { building = { type = "building_manor_house" country = "c:RUS" levels = 1 region = "STATE_URAL" } country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_copper_mine" }
+			}
+			create_building = {
+				building = "building_gold_mine"
+				add_ownership = { building = { type = "building_manor_house" country = "c:RUS" levels = 1 region = "STATE_URAL" } }
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_gold_mine" }
+			}
+			create_building = {
+				building = "building_tooling_workshop"
+				add_ownership = { building = { type = "building_manor_house" country = "c:RUS" levels = 2 region = "STATE_URAL" } }
+				reserves = 1
+				activate_production_methods = { "pm_pig_iron" }
+			}
+			create_building = {
+				building = "building_logging_camp"
+				add_ownership = { country = { country = "c:RUS" levels = 2 } building = { type = "building_manor_house" country = "c:RUS" levels = 2 region = "STATE_URAL" } }
+				reserves = 1
+				activate_production_methods = { "pm_saw_mills" "pm_hardwood" "pm_no_equipment" "pm_road_carts" }
+			}
+			create_building = {
+				building = "building_wheat_farm"
+				add_ownership = { country = { country = "c:RUS" levels = 2 } }
+				reserves = 1
+				activate_production_methods = { "pm_simple_farming" }
+			}
+		}
+	}
+
+	s:STATE_CHELYABINSK = {
+		region_state:KZH = {
+		}
+		region_state:RUS = {
+		establish_cossack_host = yes
+			create_building = {
+				building = "building_iron_mine"
+				add_ownership = { country = { country = "c:RUS" levels = 2 } building = { type = "building_manor_house" country = "c:RUS" levels = 1 region = "STATE_CHELYABINSK" } }
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_iron_mine" "pm_no_explosives" "pm_no_steam_automation" "pm_road_carts" }
+			}
+			create_building = {
+				building = "building_arms_industry"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_muskets" }
+			}
+			create_building = {
+				building = "building_logging_camp"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } building = { type = "building_manor_house" country = "c:RUS" levels = 1 region = "STATE_CHELYABINSK" } }
+				reserves = 1
+				activate_production_methods = { "pm_saw_mills" }
+			}
+			create_building = {
+				building = "building_wheat_farm"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_simple_farming" }
+			}
+		}
+		region_state:OZH = {
+		}
+	}
+
+	s:STATE_TOMSK = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
+			}
+			create_building = {
+				building = "building_iron_mine"
+				add_ownership = { building = { type = "building_manor_house" country = "c:RUS" levels = 1 region = "STATE_TOMSK" } country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_iron_mine" }
+			}
+			create_building = {
+				building = "building_coal_mine"
+				add_ownership = { building = { type = "building_manor_house" country = "c:RUS" levels = 1 region = "STATE_TOMSK" } }
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_coal_mine" }
+			}
+			create_building = {
+				building = "building_logging_camp"
+				add_ownership = { building = { type = "building_manor_house" country = "c:RUS" levels = 2 region = "STATE_TOMSK" } country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_saw_mills" }
+			}
+			create_building = {
+				building = "building_wheat_farm"
+				add_ownership = { country = { country = "c:RUS" levels = 2 } }
+				reserves = 1
+				activate_production_methods = { "pm_simple_farming" }
+			}
+			create_building = {
+				building = "building_livestock_ranch"
+				add_ownership = { building = { type = "building_manor_house" country = "c:RUS" levels = 2 region = "STATE_TOMSK" } }
+				reserves = 1
+				activate_production_methods = { "pm_open_air_stockyards" }
+			}
+		}
+	}
+
+	s:STATE_TUVA = {
+		region_state:QNG = {
+			create_building = {
+				building = "building_livestock_ranch"
+				add_ownership = { building = { type = "building_manor_house" country = "c:QNG" levels = 1 region = "STATE_TUVA" } }
+				reserves = 1
+			}
+		}
+	}
+
+	s:STATE_TOBOLSK = {
+		region_state:RUS = {
+		establish_cossack_host = yes
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
+			}
+			create_building = {
+				building = "building_trade_center"
+				add_ownership = { building = { type = "building_financial_district" country = "c:RUS" levels = 1 region = "STATE_TOBOLSK" } }
+				reserves = 1
+				activate_production_methods = { "pm_trade_center_trade_quantity_normal" }
+			}
+			create_building = {
+				building = "building_wheat_farm"
+				add_ownership = { country = { country = "c:RUS" levels = 3 } }
+				reserves = 1
+				activate_production_methods = { "pm_simple_farming" }
+			}
+			create_building = {
+				building = "building_livestock_ranch"
+				add_ownership = { building = { type = "building_manor_house" country = "c:RUS" levels = 2 region = "STATE_TOBOLSK" } }
+				reserves = 1
+				activate_production_methods = { "pm_open_air_stockyards" }
+			}
+			create_building = {
+				building = "building_logging_camp"
+				add_ownership = { country = { country = "c:RUS" levels = 2 } building = { type = "building_manor_house" country = "c:RUS" levels = 1 region = "STATE_TOBOLSK" } }
+				reserves = 1
+				activate_production_methods = { "pm_saw_mills" }
+			}
+		}
+	}
+
+	s:STATE_UPPER_YENISEYSK = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_logging_camp"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_saw_mills" }
+			}
+		}
+	}
+
+	s:STATE_OB={
+		region_state:RUS={
+		}
+	}
+
+	s:STATE_KAMCHATKA = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_whaling_station"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_wooden_whaling_ships" }
+			}
+			create_building = {
+				building = "building_fishing_wharf"
+				add_ownership = { building = { type = "building_financial_district" country = "c:RUS" levels = 1 region = "STATE_KAMCHATKA" } }
+				reserves = 1
+				activate_production_methods = { "pm_simple_fishing" }
+			}
+			create_building = {
+				building = "building_port"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_basic_port" }
+			}
+		}
+	}
+
+	s:STATE_OKHOTSK = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_port"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_basic_port" }
+			}
+			create_building = {
+				building = "building_fishing_wharf"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_simple_fishing" }
+			}
+		}
+	}
+
+	s:STATE_YAKUTSK = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_logging_camp"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } building = { type = "building_manor_house" country = "c:RUS" levels = 1 region = "STATE_YAKUTSK" } }
+				reserves = 1
+				activate_production_methods = { "pm_saw_mills" }
+			}
+			create_building = {
+				building = "building_livestock_ranch"
+				add_ownership = { building = { type = "building_manor_house" country = "c:RUS" levels = 1 region = "STATE_YAKUTSK" } }
+				reserves = 1
+				activate_production_methods = { "pm_open_air_stockyards" }
+			}
+		}
+		region_state:QNG = {
+		}
+	}
+
+	s:STATE_TRANS_BAIKAL = {
+		region_state:QNG = {
+			create_building = {
+				building = "building_lead_mine"
+				add_ownership = { country = { country = "c:QNG" levels = 2 } }
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_lead_mine" }
+			}
+			create_building = {
+				building = "building_iron_mine"
+				add_ownership = { building = { type = "building_financial_district" country = "c:QNG" levels = 1 region = "STATE_TRANS_BAIKAL" } country = { country = "c:QNG" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_iron_mine" }
+			}
+			create_building = {
+				building = "building_logging_camp"
+				add_ownership = { country = { country = "c:QNG" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_saw_mills" }
+			}
+			create_building = {
+				building = "building_livestock_ranch"
+				add_ownership = { building = { type = "building_manor_house" country = "c:QNG" levels = 2 region = "STATE_TRANS_BAIKAL" } }
+				reserves = 1
+				activate_production_methods = { "pm_open_air_stockyards" }
+			}
+			create_building = {
+				building = "building_railway"
+				add_ownership = { country = { country = "c:QNG" levels = 1 } }
+				reserves = 1
+				subsidized = yes
+				activate_production_methods = { "pm_early_trains" "pm_wooden_passenger_carriages" }
+			}
+		}
+		region_state:RUS = {
+		establish_cossack_host = yes
+			create_building = {
+				building = "building_logging_camp"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_saw_mills" }
+			}
+		}
+	}
+
+	s:STATE_IRKUTSK = {
+		region_state:RUS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:RUS" levels = 2 } }
+				reserves = 1
+				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
+			}
+			create_building = {
+				building = "building_trade_center"
+				add_ownership = { building = { type = "building_financial_district" country = "c:RUS" levels = 1 region = "STATE_IRKUTSK" } }
+				reserves = 1
+				activate_production_methods = { "pm_trade_center_trade_quantity_normal" }
+			}
+			create_building = {
+				building = "building_iron_mine"
+				add_ownership = { country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_iron_mine" }
+			}
+			create_building = {
+				building = "building_logging_camp"
+				add_ownership = { building = { type = "building_manor_house" country = "c:RUS" levels = 2 region = "STATE_IRKUTSK" } country = { country = "c:RUS" levels = 1 } }
+				reserves = 1
+				activate_production_methods = { "pm_saw_mills" }
+			}
+			create_building = {
+				building = "building_wheat_farm"
+				add_ownership = { country = { country = "c:RUS" levels = 2 } }
+				reserves = 1
+				activate_production_methods = { "pm_simple_farming" }
+			}
+		}
+		region_state:QNG = {
+		}
+	}
+}

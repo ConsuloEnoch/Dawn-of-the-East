@@ -1,0 +1,188 @@
+﻿POPS = {
+	s:STATE_TOMSK = {
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 408000 }
+			create_pop = { culture = tatar religion = sunni size = 33600 }
+			create_pop = { culture = ukrainian religion = orthodox size = 19200 }
+			create_pop = { culture = kazak religion = sunni size = 14400 }
+			create_pop = { culture = evenki religion = animist size = 4800 }
+		}
+	}
+
+	s:STATE_CHELYABINSK = {
+		region_state:KZH = {
+			create_pop = { culture = russian size = 11476 }
+			create_pop = { culture = bashkir size = 38995 }
+			create_pop = { culture = kazak size = 45243 }
+			create_pop = { culture = tatar size = 10452 }
+			create_pop = { culture = mordvin size = 5687 }
+			create_pop = { culture = ukrainian size = 6609 }
+			create_pop = { culture = chuvash size = 1538 }
+		}
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 158400 }
+			create_pop = { culture = bashkir religion = sunni size = 76800 }
+			create_pop = { culture = tatar religion = sunni size = 4800 }
+		}
+		region_state:OZH = {
+			create_pop = { culture = russian size = 28805 }
+			create_pop = { culture = kazak size = 44807 }
+			create_pop = { culture = ukrainian size = 4918 }
+			create_pop = { culture = tatar size = 546 }
+			create_pop = { culture = mordvin size = 924 }
+		}
+	}
+
+	s:STATE_URAL = {
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 571200 }
+			create_pop = { culture = ugrian religion = orthodox size = 40800 }
+			create_pop = { culture = tatar religion = sunni size = 40800 }
+			create_pop = { culture = bashkir religion = sunni size = 27200 }
+		}
+	}
+
+	s:STATE_TOBOLSK = {
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 509600 }
+			create_pop = { culture = tatar religion = sunni size = 28000 }
+			create_pop = { culture = ukrainian religion = orthodox size = 16800 }
+			create_pop = { culture = ugrian religion = orthodox size = 5600 }
+		}
+	}
+
+	s:STATE_TUVA = {
+		region_state:QNG = {
+			create_pop = { culture = tuvan size = 44602 }
+			create_pop = { culture = mongol size = 5398 }
+		}
+	}
+
+	s:STATE_KRASNOYARSK = {
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 184040 }
+			create_pop = { culture = tatar religion = sunni size = 19260 }
+			create_pop = { culture = ukrainian religion = orthodox size = 10700 }
+		}
+		region_state:QNG = {
+			create_pop = { culture = russian religion = orthodox size = 30960 }
+			create_pop = { culture = tatar religion = sunni size = 3240 }
+			create_pop = { culture = ukrainian religion = orthodox size = 1800 }
+		}
+	}
+
+	s:STATE_UPPER_YENISEYSK = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 20455 }
+			create_pop = { culture = evenki size = 29545 }
+		}
+	}
+
+	s:STATE_BURYATIA = {
+		region_state:QNG = {
+			create_pop = { culture = buryat religion = gelugpa size = 101000 }
+			create_pop = { culture = russian religion = orthodox size = 74000 }
+			create_pop = { culture = evenki religion = animist size = 5000 }
+		}
+		region_state:RUS = {
+			create_pop = { culture = buryat religion = gelugpa size = 11200 }
+			create_pop = { culture = russian religion = orthodox size = 25000 }
+			create_pop = { culture = evenki religion = animist size = 3800 }
+		}
+	}
+
+	s:STATE_IRKUTSK = {
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 231200 }
+			create_pop = { culture = buryat religion = gelugpa size = 90300 }
+			create_pop = { culture = tatar religion = sunni size = 17000 }
+		}
+		region_state:QNG = {
+			create_pop = { culture = buryat religion = gelugpa size = 1500 }
+		}
+	}
+
+	s:STATE_OB = {
+		region_state:RUS = {
+			create_pop = { culture = ugrian size = 6733 }
+			create_pop = { culture = russian size = 684 }
+			create_pop = { culture = tatar size = 583 }
+		}
+	}
+
+	s:STATE_SURGUT = {
+		region_state:RUS = {
+			create_pop = { culture = ugrian size = 10703 }
+			create_pop = { culture = russian size = 3986 }
+			create_pop = { culture = tatar size = 311 }
+		}
+	}
+
+	s:STATE_KAMCHATKA = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 2316 }
+			create_pop = { culture = inuit size = 1515 }
+			create_pop = { culture = chukchi size = 18169 }
+		}
+	}
+
+	s:STATE_OKHOTSK = {
+		region_state:RUS = {
+			create_pop = { culture = evenki religion = animist size = 7329 }
+			create_pop = { culture = evenki religion = orthodox size = 6192 }
+			create_pop = { culture = russian religion = orthodox size = 1479 }
+		}
+	}
+
+	s:STATE_YAKUTSK = {
+		region_state:RUS = {
+			create_pop = { culture = yakut religion = orthodox size = 135700 }
+			create_pop = { culture = russian religion = orthodox size = 28900 }
+			create_pop = { culture = evenki religion = animist size = 5100 }
+		}
+		region_state:QNG = {
+			create_pop = { culture = yakut religion = orthodox size = 300 }
+		}
+	}
+
+	s:STATE_KOLYMA = {
+		region_state:RUS = {
+			create_pop = { culture = yakut size = 23124 }
+			create_pop = { culture = yakut religion = animist size = 16582 }
+			create_pop = { culture = russian size = 1765 }
+			create_pop = { culture = chukchi size = 3529 }
+		}
+	}
+
+	s:STATE_TRANS_BAIKAL = {
+		region_state:QNG = {
+			create_pop = { culture = russian religion = orthodox size = 147600 }
+			create_pop = { culture = buryat religion = gelugpa size = 28000 }
+			create_pop = { culture = evenki religion = animist size = 12000 }
+			create_pop = { culture = mongol religion = gelugpa size = 2400 }
+		}
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 39600 }
+			create_pop = { culture = buryat religion = gelugpa size = 3200 }
+			create_pop = { culture = evenki religion = animist size = 7200 }
+		}
+	}
+
+	s:STATE_OUTER_MANCHURIA = {
+		region_state:QNG = {
+			create_pop = { culture = han religion = confucian size = 79200 }
+			create_pop = { culture = evenki religion = animist size = 70400 }
+			create_pop = { culture = manchu religion = confucian size = 61600 }
+			create_pop = { culture = korean religion = confucian size = 8800 }
+		}
+	}
+
+	s:STATE_AMUR = {
+		region_state:QNG = {
+			create_pop = { culture = evenki religion = animist size = 83200 }
+			create_pop = { culture = manchu religion = confucian size = 38400 }
+			create_pop = { culture = han religion = confucian size = 35200 }
+			create_pop = { culture = russian religion = orthodox size = 3200 }
+		}
+	}
+}

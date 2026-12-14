@@ -1,0 +1,620 @@
+﻿POPS = {
+	s:STATE_SVEALAND = {
+		region_state:SWE = {
+			create_pop = { culture = swedish size = 1145051 }
+			create_pop = { culture = finnish size = 33890 }
+			create_pop = { culture = ashkenazi size = 1059 }
+		}
+	}
+	s:STATE_GOTALAND = {
+		region_state:SWE = {
+			create_pop = { culture = swedish size = 850330 }
+			create_pop = { culture = finnish size = 9564 }
+			create_pop = { culture = ashkenazi size = 106 }
+		}
+	}
+	s:STATE_SCANIA = {
+		region_state:SWE = {
+			create_pop = { culture = swedish size = 539789 }
+			create_pop = { culture = ashkenazi size = 211 }
+		}
+	}
+	s:STATE_NORRLAND = {
+		region_state:SWE = {
+			create_pop = { culture = swedish size = 300537 }
+			create_pop = { culture = finnish size = 20770 }
+			create_pop = { culture = sami size = 18693 }
+		}
+	}
+	s:STATE_GOTLAND = {
+		region_state:SWE = {
+			create_pop = { culture = swedish size = 35000 }
+		}
+	}
+	s:STATE_JUTLAND = {
+		region_state:DEN = {
+			create_pop = { culture = danish size = 549000 }
+		}
+	}
+	s:STATE_ZEALAND = {
+		region_state:DEN = {
+			create_pop = { culture = danish size = 648197 }
+			create_pop = { culture = north_german size = 4402 }
+			create_pop = { culture = ashkenazi size = 4401 }
+		}
+	}
+	s:STATE_WESTERN_NORWAY = {
+		region_state:NOR = {
+			create_pop = { culture = norwegian size = 547000 }
+		}
+	}
+	s:STATE_NORTHERN_NORWAY = {
+		region_state:NOR = {
+			create_pop = { culture = norwegian size = 284640 }
+			create_pop = { culture = sami size = 39969 }
+			create_pop = { culture = finnish size = 12391 }
+		}
+	}
+	s:STATE_EASTERN_NORWAY = {
+		region_state:NOR = {
+			create_pop = { culture = norwegian size = 345996 }
+			create_pop = { culture = finnish size = 7004 }
+		}
+	}
+	s:STATE_ICELAND = {
+		region_state:DEN = {
+			create_pop = { culture = icelandic size = 63478 }
+			create_pop = { culture = danish size = 522 }
+		}
+	}
+	s:STATE_GREENLAND = {
+		region_state:DEN = {
+			create_pop = { culture = danish size = 404 }
+			create_pop = { culture = inuit religion = protestant size = 9110 }
+			create_pop = { culture = inuit religion = animist size = 1486 }
+		}
+	}
+	s:STATE_HOME_COUNTIES = {
+		region_state:GBR = {
+			create_pop = { culture = british religion = protestant size = 2816100 }
+			create_pop = { culture = irish religion = catholic pop_type = laborers size = 119200 }
+			create_pop = { culture = ashkenazi religion = jewish size = 35760 }
+			create_pop = { culture = yue religion = confucian size = 8940 }
+		}
+	}
+	s:STATE_LANCASHIRE = {
+		region_state:GBR = {
+			create_pop = { culture = british size = 2140677 }
+			create_pop = { culture = british religion = catholic size = 92356 }
+			create_pop = { culture = irish size = 86967 }
+		}
+	}
+	s:STATE_WALES = {
+		region_state:GBR = {
+			create_pop = { culture = welsh size = 832000 }
+			create_pop = { culture = british size = 208000 }
+		}
+	}
+	s:STATE_YORKSHIRE = {
+		region_state:GBR = {
+			create_pop = { culture = british size = 2152038 }
+			create_pop = { culture = irish size = 16991 }
+			create_pop = { culture = british religion = catholic size = 50971 }
+		}
+	}
+	s:STATE_HIGHLANDS = {
+		region_state:GBR = {
+			create_pop = { culture = scottish size = 451339 }
+			create_pop = { culture = scottish_gaelic size = 246496 }
+			create_pop = { culture = scottish_gaelic religion = catholic size = 82165 }
+		}
+	}
+	s:STATE_MIDLANDS = {
+		region_state:GBR = {
+			create_pop = { culture = british size = 2711201 }
+			create_pop = { culture = british religion = catholic size = 26008 }
+			create_pop = { culture = irish size = 12791 }
+		}
+	}
+	s:STATE_EAST_ANGLIA = {
+		region_state:GBR = {
+			create_pop = { culture = british size = 1651559 }
+			create_pop = { culture = british religion = catholic size = 8441 }
+		}
+	}
+	s:STATE_WEST_COUNTRY = {
+		region_state:GBR = {
+			create_pop = { culture = british size = 2062409 }
+			create_pop = { culture = british religion = catholic size = 12984 }
+			create_pop = { culture = irish size = 4607 }
+		}
+	}
+	s:STATE_LOWLANDS = {
+		region_state:GBR = {
+			create_pop = { culture = scottish size = 1432368 }
+			create_pop = { culture = scottish religion = catholic size = 199756 }
+			create_pop = { culture = scottish_gaelic size = 52200 }
+			create_pop = { culture = irish size = 55676 }
+		}
+	}
+	s:STATE_ULSTER = {
+		region_state:GBR = {
+			create_pop = { culture = scottish pop_type = aristocrats size = 15057 }
+			create_pop = { culture = irish pop_type = aristocrats size = 10038 }
+			create_pop = { culture = scottish pop_type = farmers size = 15057 }
+			create_pop = { culture = british pop_type = officers size = 2008 }
+			create_pop = { culture = scottish pop_type = officers size = 2509 }
+			create_pop = { culture = british pop_type = soldiers size = 20075 }
+			create_pop = { culture = scottish pop_type = soldiers size = 20075 }
+			create_pop = { culture = irish pop_type = soldiers size = 25094 }
+			create_pop = { culture = irish size = 1177540 }
+			create_pop = { culture = british size = 386561 }
+			create_pop = { culture = irish religion = protestant size = 173981 }
+			create_pop = { culture = scottish size = 512005 }
+		}
+	}
+	s:STATE_MUNSTER = {
+		region_state:GBR = {
+			create_pop = { culture = british pop_type = officers size = 1407 }
+			create_pop = { culture = british pop_type = soldiers size = 8040 }
+			create_pop = { culture = irish pop_type = soldiers size = 8040 }
+			create_pop = { culture = irish size = 2217441 }
+			create_pop = { culture = british size = 72868 }
+			create_pop = { culture = irish religion = protestant size = 52204 }
+		}
+	}
+	s:STATE_LEINSTER = {
+		region_state:GBR = {
+			create_pop = { culture = british pop_type = officers size = 4559 }
+			create_pop = { culture = british pop_type = soldiers size = 26343 }
+			create_pop = { culture = irish pop_type = soldiers size = 30396 }
+			create_pop = { culture = irish size = 1669305 }
+			create_pop = { culture = british size = 146784 }
+			create_pop = { culture = irish religion = protestant size = 78016 }
+			create_pop = { culture = scottish size = 4357 }
+			create_pop = { culture = british religion = jewish size = 240 }
+		}
+	}
+	s:STATE_CONNAUGHT = {
+		region_state:GBR = {
+			create_pop = { culture = british pop_type = officers size = 705 }
+			create_pop = { culture = british pop_type = soldiers size = 6041 }
+			create_pop = { culture = irish pop_type = soldiers size = 7048 }
+			create_pop = { culture = irish size = 1326618 }
+			create_pop = { culture = british size = 25946 }
+			create_pop = { culture = irish religion = protestant size = 33642 }
+		}
+	}
+	s:STATE_ILE_DE_FRANCE = {
+		region_state:FRA = {
+			create_pop = { culture = french religion = catholic size = 1823600 }
+			create_pop = { culture = french religion = protestant size = 29100 }
+			create_pop = { culture = ashkenazi religion = jewish size = 27160 }
+			create_pop = { culture = han religion = confucian size = 36860 }
+			create_pop = { culture = min religion = mahayana size = 23280 }
+		}
+	}
+	s:STATE_PROVENCE = {
+		region_state:FRA = {
+			create_pop = { culture = occitan religion = catholic size = 1023408 }
+			create_pop = { culture = north_italian religion = catholic size = 21600 }
+			create_pop = { culture = min religion = confucian size = 24192 }
+			create_pop = { culture = han religion = mahayana size = 10800 }
+		}
+		region_state:SAR = {
+			create_pop = { culture = north_italian size = 130948 }
+			create_pop = { culture = occitan size = 41052 }
+		}
+	}
+	s:STATE_NORMANDY = {
+		region_state:FRA = {
+			create_pop = { culture = french religion = catholic size = 2593536 }
+			create_pop = { culture = french religion = protestant size = 26400 }
+			create_pop = { culture = han religion = confucian size = 20064 }
+		}
+	}
+	s:STATE_LANGUEDOC = {
+		region_state:FRA = {
+			create_pop = { culture = occitan religion = catholic size = 2259738 }
+			create_pop = { culture = occitan religion = protestant size = 70200 }
+			create_pop = { culture = han religion = confucian size = 10062 }
+		}
+	}
+	s:STATE_RHONE = {
+		region_state:FRA = {
+			create_pop = { culture = french religion = catholic size = 2468864 }
+			create_pop = { culture = french religion = protestant size = 51200 }
+			create_pop = { culture = han religion = confucian size = 27136 }
+			create_pop = { culture = yue religion = mahayana size = 12800 }
+		}
+	}
+	s:STATE_FRENCH_LOW_COUNTRIES = {
+		region_state:FRA = {
+			create_pop = { culture = french religion = catholic size = 1530648 }
+			create_pop = { culture = flemish religion = catholic size = 134400 }
+			create_pop = { culture = han religion = confucian size = 14952 }
+		}
+	}
+	s:STATE_PICARDY = {
+		region_state:FRA = {
+			create_pop = { culture = french size = 1452640 }
+			create_pop = { culture = french religion = protestant size = 7216 }
+			create_pop = { culture = ashkenazi size = 144 }
+		}
+	}
+	s:STATE_ALSACE_LORRAINE = {
+		region_state:FRA = {
+			create_pop = { culture = alemannic size = 721149 }
+			create_pop = { culture = alemannic religion = protestant size = 221373 }
+			create_pop = { culture = south_german size = 237626 }
+			create_pop = { culture = south_german religion = protestant size = 4583 }
+			create_pop = { culture = french size = 215643 }
+			create_pop = { culture = ashkenazi size = 39626 }
+		}
+	}
+	s:STATE_POITOU = {
+		region_state:FRA = {
+			create_pop = { culture = french size = 1652967 }
+			create_pop = { culture = french religion = protestant size = 64037 }
+			create_pop = { culture = occitan size = 2953 }
+			create_pop = { culture = ashkenazi size = 43 }
+		}
+	}
+	s:STATE_GUYENNE = {
+		region_state:FRA = {
+			create_pop = { culture = occitan size = 1660338 }
+			create_pop = { culture = french size = 10159 }
+			create_pop = { culture = occitan religion = protestant size = 29503 }
+		}
+	}
+	s:STATE_AUVERGNE_LIMOUSIN = {
+		region_state:FRA = {
+			create_pop = { culture = occitan size = 1908962 }
+			create_pop = { culture = french size = 361674 }
+			create_pop = { culture = occitan religion = protestant size = 9107 }
+			create_pop = { culture = ashkenazi size = 257 }
+		}
+	}
+	s:STATE_BRITTANY = {
+		region_state:FRA = {
+			create_pop = { culture = breton size = 1574503 }
+			create_pop = { culture = french size = 1002368 }
+			create_pop = { culture = breton religion = protestant size = 2983 }
+			create_pop = { culture = ashkenazi size = 146 }
+		}
+	}
+	s:STATE_BURGUNDY = {
+		region_state:FRA = {
+			create_pop = { culture = french size = 1534713 }
+			create_pop = { culture = french religion = protestant size = 2563 }
+			create_pop = { culture = francoprovencal size = 12139 }
+			create_pop = { culture = ashkenazi size = 585 }
+		}
+	}
+	s:STATE_MAINE_ANJOU = {
+		region_state:FRA = {
+			create_pop = { culture = french size = 1578802 }
+			create_pop = { culture = french religion = protestant size = 1139 }
+			create_pop = { culture = ashkenazi size = 59 }
+		}
+	}
+	s:STATE_CHAMPAGNE = {
+		region_state:FRA = {
+			create_pop = { culture = french size = 1141581 }
+			create_pop = { culture = french religion = protestant size = 3436 }
+			create_pop = { culture = wallonian size = 4124 }
+			create_pop = { culture = ashkenazi size = 859 }
+		}
+	}
+	s:STATE_FRANCHE_COMTE = {
+		region_state:FRA = {
+			create_pop = { culture = french size = 758426 }
+			create_pop = { culture = french religion = protestant size = 40072 }
+			create_pop = { culture = francoprovencal size = 119977 }
+			create_pop = { culture = ashkenazi size = 1525 }
+		}
+	}
+	s:STATE_LORRAINE = {
+		region_state:FRA = {
+			create_pop = { culture = french size = 1120850 }
+			create_pop = { culture = french religion = protestant size = 11992 }
+			create_pop = { culture = ashkenazi size = 7158 }
+		}
+	}
+	s:STATE_AQUITAINE = {
+		region_state:FRA = {
+			create_pop = { culture = occitan religion = catholic size = 1772680 }
+			create_pop = { culture = french religion = protestant size = 27300 }
+			create_pop = { culture = min religion = confucian size = 20020 }
+		}
+	}
+	s:STATE_ORLEANS = {
+		region_state:FRA = {
+			create_pop = { culture = french size = 1355617 }
+			create_pop = { culture = french religion = protestant size = 4293 }
+			create_pop = { culture = ashkenazi size = 90 }
+		}
+	}
+	# Zuidholland, Noordholland, Zeeland, and Utrecht
+	s:STATE_HOLLAND = {
+		region_state:NET = {
+			create_pop = { culture = dutch size = 842695 }
+			create_pop = { culture = dutch religion = catholic size = 327150 }
+			create_pop = { culture = flemish size = 26543 }
+			create_pop = { culture = wallonian religion = protestant size = 6545 }
+			create_pop = { culture = ashkenazi size = 34158 }
+			create_pop = { culture = sephardic size = 2909 }
+		}
+	}
+	# Friesland, Overijssel, Groningen, and Drenthe
+	s:STATE_FRIESLAND = {
+		region_state:NET = {
+			create_pop = { culture = dutch size = 533327 }
+			create_pop = { culture = dutch religion = catholic size = 135201 }
+			create_pop = { culture = wallonian religion = protestant size = 429 }
+			create_pop = { culture = ashkenazi size = 11043 }
+		}
+	}
+	# Noordbrabant, Gelderland, and Limburg
+	s:STATE_GELRE = {
+		region_state:BEL = {
+			create_pop = { culture = dutch religion = catholic size = 164861 }
+			create_pop = { culture = north_german religion = catholic size = 4213 }
+			create_pop = { culture = ashkenazi size = 926 }
+		}
+		region_state:NET = {
+			create_pop = { culture = dutch size = 192826 }
+			create_pop = { culture = dutch religion = catholic size = 515412 }
+			create_pop = { culture = wallonian religion = protestant size = 777 }
+			create_pop = { culture = ashkenazi size = 5826 }
+			create_pop = { culture = north_german religion = catholic size = 15159 }
+		}
+	}
+	s:STATE_WALLONIA = {
+		region_state:BEL = {
+			create_pop = { culture = wallonian size = 1429287 }
+			create_pop = { culture = north_german religion = catholic size = 28158 }
+			create_pop = { culture = flemish size = 40657 }
+			create_pop = { culture = flemish religion = protestant size = 1370 }
+			create_pop = { culture = british size = 321 }
+			create_pop = { culture = ashkenazi size = 207 }
+		}
+		region_state:LUX = {
+			create_pop = { culture = wallonian size = 105892 }
+			create_pop = { culture = north_german religion = catholic size = 73312 }
+			create_pop = { culture = north_german size = 582 }
+			create_pop = { culture = ashkenazi size = 214 }
+		}
+	}
+	# Antwerp, Brabant, West Flanders, East Flanders, and Limburg
+	s:STATE_FLANDERS = {
+		region_state:BEL = {
+			create_pop = { culture = flemish size = 2243229 }
+			create_pop = { culture = flemish religion = protestant size = 6064 }
+			create_pop = { culture = wallonian size = 262964 }
+			create_pop = { culture = north_german religion = catholic size = 3390 }
+			create_pop = { culture = british size = 3212 }
+			create_pop = { culture = ashkenazi size = 1141 }
+		}
+	}
+	s:STATE_AUSTRIA = {
+		region_state:AUS = {
+			create_pop = { culture = south_german size = 1969865 }
+			create_pop = { culture = ashkenazi size = 2002 }
+			create_pop = { culture = hungarian size = 16044 }
+			create_pop = { culture = czech religion = catholic size = 24067 }
+			create_pop = { culture = hungarian religion = protestant size = 8022 }
+		}
+	}
+	s:STATE_BOHEMIA = {
+		region_state:AUS = {
+			create_pop = { culture = south_german size = 1499459 }
+			create_pop = { culture = czech religion = catholic pop_type = shopkeepers size = 19998 }
+			create_pop = { culture = ashkenazi pop_type = shopkeepers size = 5000 }
+			create_pop = { culture = ashkenazi pop_type = clerks size = 14999 }
+			create_pop = { culture = ashkenazi pop_type = laborers size = 29997 }
+			create_pop = { culture = czech religion = catholic pop_type = soldiers size = 29997 }
+			create_pop = { culture = czech religion = catholic pop_type = clerks size = 19998 }
+			create_pop = { culture = czech religion = catholic size = 2504559 }
+			create_pop = { culture = ashkenazi size = 25993 }
+		}
+	}
+	s:STATE_MORAVIA = {
+		region_state:AUS = {
+			create_pop = { culture = south_german pop_type = aristocrats size = 10008 }
+			create_pop = { culture = czech pop_type = aristocrats size = 3503 }
+			create_pop = { culture = ashkenazi pop_type = shopkeepers size = 1001 }
+			create_pop = { culture = ashkenazi pop_type = clerks size = 2001 }
+			create_pop = { culture = ashkenazi pop_type = laborers size = 10008 }
+			create_pop = { culture = czech religion = catholic pop_type = shopkeepers size = 10007 }
+			create_pop = { culture = czech religion = catholic pop_type = soldiers size = 30023 }
+			create_pop = { culture = czech religion = catholic pop_type = clerks size = 5004 }
+			create_pop = { culture = south_german size = 470767 }
+			create_pop = { culture = czech religion = catholic size = 1159381 }
+			create_pop = { culture = czech religion = protestant size = 5066 }
+			create_pop = { culture = ashkenazi religion = jewish size = 21913 }
+			create_pop = { culture = polish size = 181818 }
+			create_pop = { culture = polish religion = protestant size = 1778 }
+			create_pop = { culture = north_german religion = catholic size = 131879 }
+			create_pop = { culture = north_german size = 55843 }
+		}
+	}
+	s:STATE_STYRIA = {
+		region_state:AUS = {
+			create_pop = { culture = south_german size = 667687 }
+			create_pop = { culture = slovene size = 72313 }
+		}
+	}
+	s:STATE_TYROL = {
+		region_state:AUS = {
+			create_pop = { culture = south_german size = 429820 }
+			create_pop = { culture = alemannic religion = catholic size = 130180 }
+		}
+	}
+	s:STATE_SOUTH_TYROL = {
+		region_state:AUS = {
+			create_pop = { culture = south_german size = 182627 }
+			create_pop = { culture = north_italian size = 307373 }
+		}
+	}
+	s:STATE_POMERANIA = {
+		region_state:PRU = {
+			create_pop = { culture = north_german size = 1029629 }
+			create_pop = { culture = north_german religion = catholic size = 105105 }
+			create_pop = { culture = polish size = 20213 }
+			create_pop = { culture = ashkenazi size = 5053 }
+		}
+	}
+	s:STATE_ELBE = {
+		region_state:HAN = {
+			create_pop = { culture = north_german size = 757988 }
+			create_pop = { culture = north_german religion = catholic size = 4004 }
+			create_pop = { culture = ashkenazi size = 8008 }
+		}
+	}
+	s:STATE_EAST_SWITZERLAND = {
+		region_state:SWI = {
+			create_pop = { culture = alemannic religion = catholic size = 339604 }
+			create_pop = { culture = alemannic size = 412176 }
+			create_pop = { culture = north_italian size = 198220 }
+		}
+	}
+	s:STATE_WEST_SWITZERLAND = {
+		region_state:SWI = {
+			create_pop = { culture = francoprovencal size = 136909 }
+			create_pop = { culture = francoprovencal religion = protestant size = 298746 }
+			create_pop = { culture = alemannic size = 476321 }
+			create_pop = { culture = alemannic religion = catholic size = 218024 }
+		}
+	}
+	s:STATE_WESTPHALIA = {
+		region_state:PRU = {
+			create_pop = { culture = north_german religion = catholic size = 836977 }
+			create_pop = { culture = ashkenazi size = 1004 }
+			create_pop = { culture = north_german size = 542019 }
+		}
+	}
+	s:STATE_ANHALT = {
+		region_state:PRU = {
+			create_pop = { culture = north_german size = 1376931 }
+			create_pop = { culture = north_german religion = catholic size = 200072 }
+			create_pop = { culture = ashkenazi size = 2997 }
+		}
+	}
+	s:STATE_RHINELAND = {
+		region_state:BAV = {
+			create_pop = { culture = south_german size = 252686 }
+			create_pop = { culture = ashkenazi size = 2005 }
+			create_pop = { culture = south_german religion = protestant size = 305309 }
+		}
+		region_state:PRU = {
+			create_pop = { culture = north_german religion = catholic size = 431628 }
+			create_pop = { culture = french size = 8551 }
+			create_pop = { culture = north_german size = 329821 }
+		}
+	}
+	s:STATE_NORTH_RHINE = {
+		region_state:PRU = {
+			create_pop = { culture = north_german religion = catholic size = 850222 }
+			create_pop = { culture = north_german size = 184145 }
+			create_pop = { culture = wallonian size = 4095 }
+			create_pop = { culture = ashkenazi size = 1538 }
+		}
+	}
+
+	s:STATE_RUHR = {
+		region_state:PRU = {
+			create_pop = { culture = north_german religion = catholic size = 722086 }
+			create_pop = { culture = north_german size = 156370 }
+			create_pop = { culture = ashkenazi size = 1544 }
+		}
+	}
+	s:STATE_BRANDENBURG = {
+		region_state:PRU = {
+			create_pop = { culture = north_german size = 1585928 }
+			create_pop = { culture = ashkenazi size = 8954 }
+			create_pop = { culture = north_german religion = catholic size = 44769 }
+			create_pop = { culture = polish size = 20349 }
+		}
+	}
+	s:STATE_SCHLESWIG_HOLSTEIN = {
+		region_state:SCH = {
+			create_pop = { culture = north_german size = 202138 }
+			create_pop = { culture = danish size = 137862 }
+		}
+		region_state:HOL = {
+			create_pop = { culture = north_german size = 457935 }
+			create_pop = { culture = ashkenazi size = 2004 }
+			create_pop = { culture = north_german religion = catholic size = 10020 }
+			create_pop = { culture = danish size = 20041 }
+		}
+	}
+	s:STATE_WURTTEMBERG = {
+		region_state:WUR = {
+			create_pop = { culture = south_german religion = protestant size = 966231 }
+			create_pop = { culture = south_german size = 624711 }
+			create_pop = { culture = alemannic size = 189058 }
+		}
+	}
+	s:STATE_BADEN = {
+		region_state:BAD = {
+			create_pop = { culture = south_german size = 904272 }
+			create_pop = { culture = ashkenazi size = 1998 }
+			create_pop = { culture = south_german religion = protestant size = 250730 }
+			create_pop = { culture = alemannic size = 143000 }
+		}
+	}
+	s:STATE_HANNOVER = {
+		region_state:HAN = {
+			create_pop = { culture = north_german size = 1163634 }
+			create_pop = { culture = north_german religion = catholic size = 234344 }
+			create_pop = { culture = ashkenazi size = 8012 }
+			create_pop = { culture = dutch size = 4010 }
+		}
+	}
+	s:STATE_BRUNSWICK = {
+		region_state:HAN = {
+			create_pop = { culture = north_german size = 401969 }
+			create_pop = { culture = north_german religion = catholic size = 8031 }
+		}
+		region_state:PRU = {
+			create_pop = { culture = north_german size = 115000 }
+		}
+	}
+	s:STATE_BAVARIA = {
+		region_state:BAV = {
+			create_pop = { culture = south_german size = 1689721 }
+			create_pop = { culture = south_german religion = protestant size = 55252 }
+			create_pop = { culture = ashkenazi size = 5027 }
+		}
+	}
+	s:STATE_FRANCONIA = {
+		region_state:BAV = {
+			create_pop = { culture = south_german size = 1053927 }
+			create_pop = { culture = ashkenazi size = 4008 }
+			create_pop = { culture = south_german religion = protestant size = 822065 }
+		}
+	}
+	s:STATE_SAXONY = {
+		region_state:PRU = {
+			create_pop = { culture = north_german size = 2081094 }
+			create_pop = { culture = north_german religion = catholic size = 21587 }
+			create_pop = { culture = ashkenazi size = 7022 }
+			create_pop = { culture = sorb size = 150170 }
+			create_pop = { culture = sorb religion = protestant size = 50127 }
+		}
+	}
+	s:STATE_HESSE = {
+		region_state:HES = {
+			create_pop = { culture = north_german size = 1405675 }
+			create_pop = { culture = ashkenazi size = 14814 }
+			create_pop = { culture = north_german religion = catholic size = 514511 }
+		}
+	}
+	s:STATE_MECKLENBURG = {
+		region_state:PRU = {
+			create_pop = { culture = north_german size = 575997 }
+			create_pop = { culture = ashkenazi size = 4003 }
+		}
+	}
+}

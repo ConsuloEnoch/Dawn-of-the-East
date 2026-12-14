@@ -1,0 +1,529 @@
+﻿POPS = {
+	s:STATE_DAGESTAN = {
+		region_state:RUS = {
+			create_pop = { culture = dagestani size = 89361 }
+			create_pop = { culture = sephardic size = 7262 }
+			create_pop = { culture = ossetian size = 33036 }
+			create_pop = { culture = armenian size = 2503 }
+			create_pop = { culture = russian size = 12471 }
+			create_pop = { culture = ukrainian size = 2849 }
+			create_pop = { culture = persian size = 2518 }
+		}
+		region_state:CHC = {
+			create_pop = { culture = dagestani size = 203515 }
+			create_pop = { culture = chechen size = 6485 }
+		}
+		region_state:TKI = {
+			create_pop = { culture = caucasian_turk size = 31072 }
+			create_pop = { culture = dagestani size = 24857 }
+			create_pop = { culture = persian size = 2071 }
+		}
+	}
+	s:STATE_KUBAN = {
+		region_state:RUS = {
+			create_pop = { culture = circassian size = 159134 }
+			create_pop = { culture = caucasian_turk size = 23496 }
+			create_pop = { culture = greek size = 11108 }
+			create_pop = { culture = russian size = 64081 }
+			create_pop = { culture = ukrainian size = 111928 }
+			create_pop = { culture = east_german size = 10253 }
+		}
+		region_state:CIR = {
+			create_pop = { culture = circassian size = 549153 }
+			create_pop = { culture = abkhazian size = 50847 }
+		}
+	}
+	s:STATE_ARMENIA = {
+		region_state:RUS = {
+			create_pop = { culture = armenian size = 144460 }
+			create_pop = { culture = russian size = 5217 }
+			create_pop = { culture = azerbaijani religion = sunni size = 80171 }
+			create_pop = { culture = azerbaijani size = 22414 }
+			create_pop = { culture = kurdish size = 15897 }
+			create_pop = { culture = polish size = 462 }
+			create_pop = { culture = assyrian size = 951 }
+			create_pop = { culture = greek size = 428 }
+		}
+	}
+	s:STATE_AZERBAIJAN = {
+		region_state:RUS = {
+			create_pop = { culture = azerbaijani size = 94900 }
+			create_pop = { culture = sephardic size = 3014 }
+			create_pop = { culture = azerbaijani religion = sunni size = 83711 }
+			create_pop = { culture = armenian size = 19238 }
+			create_pop = { culture = dagestani size = 22098 }
+			create_pop = { culture = east_german size = 1248 }
+			create_pop = { culture = russian size = 28612 }
+			create_pop = { culture = persian size = 47179 }
+		}
+	}
+	s:STATE_GREATER_CAUCASUS = {
+		region_state:RUS = {
+			create_pop = { culture = georgian size = 603776 }
+			create_pop = { culture = sephardic size = 9831 }
+			create_pop = { culture = east_german size = 6554 }
+			create_pop = { culture = ossetian size = 72750 }
+			create_pop = { culture = armenian size = 271451 }
+			create_pop = { culture = dagestani size = 6232 }
+			create_pop = { culture = azerbaijani religion = sunni size = 31179 }
+			create_pop = { culture = azerbaijani size = 61666 }
+			create_pop = { culture = russian size = 58454 }
+			create_pop = { culture = greek size = 37806 }
+			create_pop = { culture = turkish size = 20301 }
+		}
+		region_state:ABK = {
+			create_pop = { culture = abkhazian religion = orthodox size = 43077 }
+			create_pop = { culture = abkhazian size = 24615 }
+			create_pop = { culture = georgian size = 12308 }
+		}
+		region_state:MNL = {
+			create_pop = { culture = georgian size = 220000 }
+		}
+		region_state:SVN = {
+			create_pop = { culture = georgian size = 25000 }
+		}
+	}
+	s:STATE_SAMARA = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 726445 }
+			create_pop = { culture = tatar size = 114156 }
+			create_pop = { culture = mordvin size = 108967 }
+			create_pop = { culture = east_german religion = protestant size = 62267 }
+			create_pop = { culture = ukrainian size = 41511 }
+			create_pop = { culture = chuvash size = 51889 }
+			create_pop = { culture = bashkir size = 31133 }
+			create_pop = { culture = kalmyk religion = orthodox size = 3632 }
+		}
+		region_state:KZH = {
+			create_pop = { culture = russian size = 85000 }
+			create_pop = { culture = tatar size = 12000 }
+			create_pop = { culture = bashkir size = 31000 }
+			create_pop = { culture = kazak size = 42000 }
+		}
+	}
+	s:STATE_KAZAN = {
+		region_state:RUS = {
+			create_pop = { culture = tatar size = 479571 }
+			create_pop = { culture = tatar religion = orthodox size = 53685 }
+			create_pop = { culture = russian size = 483708 }
+			create_pop = { culture = chuvash size = 69269 }
+			create_pop = { culture = bashkir size = 48136 }
+			create_pop = { culture = mordvin size = 16437 }
+			create_pop = { culture = mari size = 9194 }
+		}
+	}
+	s:STATE_SARATOV = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 948149 }
+			create_pop = { culture = tatar size = 56536 }
+			create_pop = { culture = ukrainian size = 65506 }
+			create_pop = { culture = mordvin size = 70702 }
+			create_pop = { culture = chuvash size = 18395 }
+			create_pop = { culture = east_german religion = orthodox size = 21386 }
+			create_pop = { culture = east_german religion = protestant size = 59326 }
+		}
+	}
+	s:STATE_ASTRAKHAN = {
+		region_state:RUS = {
+			create_pop = { culture = russian size = 220680 }
+			create_pop = { culture = kazak size = 9689 }
+			create_pop = { culture = kalmyk size = 3881 }
+			create_pop = { culture = ukrainian size = 16147 }
+			create_pop = { culture = tatar size = 29065 }
+			create_pop = { culture = east_german religion = protestant size = 538 }
+		}
+	}
+	s:STATE_URALSK = {
+		region_state:KZH = {
+			create_pop = { culture = kazak religion = sunni size = 154800 }
+			create_pop = { culture = russian religion = orthodox size = 25200 }
+		}
+		region_state:BKH = {
+			create_pop = { culture = kazak religion = sunni size = 77600 }
+			create_pop = { culture = tatar religion = sunni size = 2400 }
+		}
+		region_state:TRM = {
+			create_pop = { culture = turkmen size = 9607 }
+			create_pop = { culture = russian size = 40 }
+			create_pop = { culture = kazak size = 140 }
+		}
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 27900 }
+			create_pop = { culture = kazak religion = sunni size = 14400 }
+			create_pop = { culture = tatar religion = sunni size = 2700 }
+		}
+	}
+	s:STATE_AKTOBE = {
+		region_state:KZH = {
+			create_pop = { culture = kazak religion = sunni size = 198000 }
+			create_pop = { culture = tatar religion = sunni size = 22000 }
+		}
+	}
+	s:STATE_SEMIRECHE = {
+		region_state:OZH = {
+			create_pop = { culture = kazak religion = sunni size = 307800 }
+			create_pop = { culture = russian religion = orthodox size = 27200 }
+		}
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 30000 }
+			create_pop = { culture = kazak religion = sunni size = 17000 }
+			create_pop = { culture = tatar religion = sunni size = 3000 }
+		}
+		region_state:ILI = {
+			create_pop = { culture = kazak religion = sunni size = 5000 }
+		}
+	}
+	s:STATE_AKMOLINSK = {
+		region_state:OZH = {
+			create_pop = { culture = kazak religion = sunni size = 260400 }
+			create_pop = { culture = russian religion = orthodox size = 19600 }
+		}
+		region_state:RUS = {
+			create_pop = { culture = russian religion = orthodox size = 18000 }
+			create_pop = { culture = kazak religion = sunni size = 10200 }
+			create_pop = { culture = tatar religion = sunni size = 1800 }
+		}
+	}
+	s:STATE_JETISY = {
+		region_state:ILI = {
+			create_pop = { culture = kazak religion = sunni size = 67200 }
+			create_pop = { culture = uighur religion = sunni size = 44800 }
+			create_pop = { culture = kirgiz religion = sunni size = 32000 }
+			create_pop = { culture = manchu religion = confucian pop_type = soldiers size = 8000 }
+			create_pop = { culture = han religion = confucian size = 4800 }
+			create_pop = { culture = mongol religion = gelugpa size = 3200 }
+		}
+	}
+	s:STATE_KHIVA = {
+		region_state:KHI = {
+			create_pop = { culture = uzbek religion = sunni size = 349600 }
+			create_pop = { culture = persian religion = shiite pop_type = slaves size = 182400 }
+			create_pop = { culture = turkmen religion = sunni size = 144400 }
+			create_pop = { culture = kazak religion = sunni size = 53200 }
+			create_pop = { culture = turkmen religion = sunni pop_type = slaves size = 20520 }
+			create_pop = { culture = russian religion = orthodox pop_type = slaves size = 9880 }
+		}
+		region_state:KZH = {
+			create_pop = { culture = kazak size = 9591 }
+			create_pop = { culture = persian pop_type = slaves size = 409 }
+		}
+		region_state:TRM = {
+			create_pop = { culture = turkmen size = 12222 }
+			create_pop = { culture = persian pop_type = slaves size = 2010 }
+		}
+	}
+	s:STATE_UZBEKIA = {
+		region_state:BUK = {
+			create_pop = { culture = uzbek religion = sunni size = 976800 }
+			create_pop = { culture = persian religion = shiite pop_type = slaves size = 148000 }
+			create_pop = { culture = kazak religion = sunni size = 118400 }
+			create_pop = { culture = tajik religion = sunni size = 103600 }
+			create_pop = { culture = turkmen religion = sunni size = 59200 }
+			create_pop = { culture = sephardic religion = jewish size = 29600 }
+			create_pop = { culture = tajik religion = sunni pop_type = slaves size = 44400 }
+		}
+	}
+	s:STATE_TAJIKISTAN = {
+		region_state:KOK = {
+			create_pop = { culture = tajik religion = sunni size = 144681 }
+			create_pop = { culture = kirgiz religion = sunni size = 18085 }
+			create_pop = { culture = uzbek religion = sunni size = 7234 }
+			create_pop = { culture = tajik religion = sunni pop_type = slaves size = 15000 }
+		}
+		region_state:BUK = {
+			create_pop = { culture = tajik religion = sunni size = 198000 }
+			create_pop = { culture = uzbek religion = sunni size = 133200 }
+			create_pop = { culture = tajik religion = sunni pop_type = slaves size = 25200 }
+			create_pop = { culture = kirgiz religion = sunni size = 3600 }
+		}
+		region_state:ILI = {
+			create_pop = { culture = tajik religion = sunni size = 55319 }
+			create_pop = { culture = kirgiz religion = sunni size = 6915 }
+			create_pop = { culture = uzbek religion = sunni size = 2766 }
+		}
+	}
+	s:STATE_KIRGHIZIA = {
+		region_state:ILI = {
+			create_pop = { culture = kirgiz religion = sunni size = 173579 }
+			create_pop = { culture = kirgiz religion = animist size = 6000 }
+			create_pop = { culture = uzbek religion = sunni size = 117789 }
+			create_pop = { culture = kazak religion = sunni size = 30211 }
+			create_pop = { culture = uighur religion = sunni size = 23368 }
+			create_pop = { culture = manchu religion = confucian pop_type = soldiers size = 2000 }
+			create_pop = { culture = tajik religion = sunni size = 17053 }
+		}
+		region_state:KOK = {
+			create_pop = { culture = kirgiz religion = sunni size = 73221 }
+			create_pop = { culture = uzbek religion = sunni size = 51411 }
+			create_pop = { culture = uzbek religion = sunni pop_type = slaves size = 22000 }
+			create_pop = { culture = kazak religion = sunni size = 7789 }
+			create_pop = { culture = uighur religion = sunni size = 6232 }
+			create_pop = { culture = tajik religion = sunni size = 9347 }
+		}
+	}
+	s:STATE_SYRDARYA = {
+		region_state:KZH = {
+			create_pop = { culture = kazak size = 74450 }
+			create_pop = { culture = uzbek size = 5550 }
+		}
+		region_state:OZH = {
+			create_pop = { culture = kazak size = 60000 }
+		}
+		region_state:ILI = {
+			create_pop = { culture = kazak religion = sunni size = 153983 }
+			create_pop = { culture = kirgiz religion = sunni size = 19695 }
+			create_pop = { culture = uzbek religion = sunni size = 5371 }
+		}
+		region_state:KOK = {
+			create_pop = { culture = kazak religion = sunni size = 136000 }
+			create_pop = { culture = uzbek religion = sunni size = 34000 }
+		}
+		region_state:UZH = {
+			create_pop = { culture = kazak religion = sunni size = 155617 }
+			create_pop = { culture = kirgiz religion = sunni size = 19905 }
+			create_pop = { culture = uzbek religion = sunni size = 5429 }
+		}
+	}
+	s:STATE_MERZ = {
+		region_state:KHI = {
+			create_pop = { culture = turkmen religion = sunni size = 38400 }
+			create_pop = { culture = persian religion = shiite pop_type = slaves size = 1600 }
+		}
+		region_state:BUK = {
+			create_pop = { culture = turkmen religion = sunni size = 63200 }
+			create_pop = { culture = persian religion = shiite pop_type = slaves size = 13600 }
+			create_pop = { culture = uzbek religion = sunni size = 3200 }
+		}
+		region_state:TRM = {
+			create_pop = { culture = turkmen size = 151020 }
+			create_pop = { culture = persian size = 3020 }
+			create_pop = { culture = persian pop_type = slaves size = 9021 }
+		}
+	}
+	s:STATE_FERGANA = {
+		region_state:KOK = {
+			create_pop = { culture = uzbek religion = sunni size = 652800 }
+			create_pop = { culture = kirgiz religion = sunni size = 244800 }
+			create_pop = { culture = tajik religion = sunni size = 86700 }
+			create_pop = { culture = tajik religion = sunni pop_type = slaves size = 15300 }
+			create_pop = { culture = uighur religion = sunni pop_type = slaves size = 15300 }
+			create_pop = { culture = sephardic religion = jewish pop_type = shopkeepers size = 5100 }
+		}
+	}
+	s:STATE_TURKMENIA = {
+		region_state:TRM = {
+			create_pop = { culture = turkmen size = 246004 }
+			create_pop = { culture = persian size = 33020 }
+			create_pop = { culture = persian pop_type = slaves size = 44021 }
+		}
+		region_state:KHI = {
+			create_pop = { culture = turkmen religion = sunni size = 76800 }
+			create_pop = { culture = persian religion = shiite pop_type = slaves size = 3200 }
+		}
+	}
+	s:STATE_PASHTUNISTAN = {
+		region_state:KAB = {
+			create_pop = { culture = pashtun size = 765449 }
+			create_pop = { culture = panjabi religion = sunni size = 118934 }
+			create_pop = { culture = panjabi religion = hindu size = 12244 }
+			create_pop = { culture = panjabi religion = hindu pop_type = slaves size = 23373 }
+		}
+		region_state:CHT = {
+			create_pop = { culture = pashtun size = 143011 }
+			create_pop = { culture = panjabi religion = sunni size = 20397 }
+			create_pop = { culture = kho religion = sunni size = 56194 }
+			create_pop = { culture = kho religion = animist size = 7650 }
+			create_pop = { culture = pashtun pop_type = slaves size = 10198 }
+			create_pop = { culture = kho religion = animist pop_type = slaves size = 2550 }
+		}
+		region_state:PAN = {
+			create_pop = { culture = pashtun religion = sunni size = 742000 }
+			create_pop = { culture = panjabi religion = sunni size = 532000 }
+			create_pop = { culture = panjabi religion = hindu size = 98000 }
+			create_pop = { culture = panjabi religion = sikh size = 28000 }
+		}
+	}
+	s:STATE_KANDAHAR = {
+		region_state:KAN = {
+			create_pop = { culture = pashtun religion = sunni size = 803600 }
+			create_pop = { culture = tajik religion = sunni size = 83300 }
+			create_pop = { culture = hazara religion = shiite size = 53900 }
+			create_pop = { culture = uzbek religion = sunni size = 39200 }
+		}
+	}
+	s:STATE_KABUL = {
+		region_state:KAB = {
+			create_pop = { culture = pashtun religion = sunni size = 720000 }
+			create_pop = { culture = tajik religion = sunni size = 348000 }
+			create_pop = { culture = hazara religion = shiite size = 96000 }
+			create_pop = { culture = panjabi religion = hindu pop_type = shopkeepers size = 36000 }
+		}
+		region_state:KAF = {
+			create_pop = { culture = kho religion = hindu size = 22817 }
+			create_pop = { culture = kho religion = hindu pop_type = slaves size = 2243 }
+			create_pop = { culture = pashtun size = 4940 }
+		}
+	}
+
+	s:STATE_HERAT = {
+		region_state:HER = {
+			create_pop = { culture = persian religion = shiite size = 537600 }
+			create_pop = { culture = pashtun religion = sunni size = 230400 }
+			create_pop = { culture = tajik religion = sunni size = 115200 }
+			create_pop = { culture = uzbek religion = sunni size = 76800 }
+		}
+	}
+
+	s:STATE_NORTHERN_BALUCHISTAN = {
+		region_state:KAN = {
+			create_pop = { culture = baluchi size = 30633 }
+			create_pop = { culture = pashtun size = 2757 }
+			create_pop = { culture = persian pop_type = slaves size = 1610 }
+		}
+	}
+
+	s:STATE_BALKH = {
+		region_state:KUN = {
+			create_pop = { culture = tajik religion = sunni size = 75173 }
+			create_pop = { culture = uzbek religion = sunni size = 23007 }
+			create_pop = { culture = pashtun religion = sunni size = 11036 }
+			create_pop = { culture = turkmen religion = sunni size = 9167 }
+			create_pop = { culture = bedouin religion = sunni size = 934 }
+			create_pop = { culture = persian religion = shiite size = 1862 }
+			create_pop = { culture = persian religion = shiite pop_type = slaves size = 4052 }
+			create_pop = { culture = hazara religion = shiite size = 2769 }
+		}
+		region_state:BUK = {
+			create_pop = { culture = tajik size = 18211 }
+			create_pop = { culture = persian size = 6269 }
+			create_pop = { culture = hazara size = 9077 }
+			create_pop = { culture = hazara religion = sunni size = 1106 }
+			create_pop = { culture = persian pop_type = slaves size = 4011 }
+			create_pop = { culture = tajik pop_type = slaves size = 1990 }
+			create_pop = { culture = pashtun size = 8369 }
+			create_pop = { culture = bedouin size = 2997 }
+			create_pop = { culture = turkmen size = 3992 }
+			create_pop = { culture = uzbek size = 8978 }
+		}
+		region_state:MAI = {
+			create_pop = { culture = uzbek size = 30708 }
+			create_pop = { culture = turkmen size = 14869 }
+			create_pop = { culture = pashtun size = 6345 }
+			create_pop = { culture = tajik size = 4061 }
+			create_pop = { culture = hazara pop_type = slaves size = 1019 }
+			create_pop = { culture = persian pop_type = slaves size = 2998 }
+		}
+		region_state:ILI = {
+			create_pop = { culture = tajik religion = sunni size = 7278 }
+			create_pop = { culture = uzbek religion = sunni size = 2227 }
+			create_pop = { culture = pashtun religion = sunni size = 1069 }
+			create_pop = { culture = turkmen religion = sunni size = 887 }
+			create_pop = { culture = bedouin religion = sunni size = 91 }
+			create_pop = { culture = persian religion = shiite size = 180 }
+			create_pop = { culture = hazara religion = shiite size = 268 }
+		}
+	}
+
+	s:STATE_QUETTA = {
+		region_state:KAN = {
+			create_pop = { culture = pashtun size = 50726 }
+			create_pop = { culture = panjabi religion = hindu size = 7589 }
+			create_pop = { culture = baluchi size = 31747 }
+			create_pop = { culture = panjabi size = 6345 }
+			create_pop = { culture = lacustrine_bantu pop_type = slaves size = 23593 }
+		}
+		region_state:KAB = {
+			create_pop = { culture = pashtun size = 93428 }
+			create_pop = { culture = baluchi size = 49705 }
+			create_pop = { culture = sindi size = 30837 }
+			create_pop = { culture = panjabi religion = hindu size = 30850 }
+			create_pop = { culture = lacustrine_bantu pop_type = slaves size = 15180 }
+		}
+	}
+
+	s:STATE_CENTRAL_HIGHLANDS = {
+		region_state:KAB = {
+			create_pop = { culture = hazara size = 42859 }
+			create_pop = { culture = hazara pop_type = slaves size = 42859 }
+			create_pop = { culture = tajik size = 12587 }
+			create_pop = { culture = pashtun size = 7304 }
+			create_pop = { culture = uzbek size = 4391 }
+		}
+		region_state:HER = {
+			create_pop = { culture = hazara size = 7300 }
+			create_pop = { culture = hazara pop_type = slaves size = 4258 }
+			create_pop = { culture = tajik size = 22407 }
+			create_pop = { culture = pashtun size = 1035 }
+		}
+		region_state:KAN = {
+			create_pop = { culture = hazara size = 19147 }
+			create_pop = { culture = tajik size = 6389 }
+			create_pop = { culture = hazara pop_type = slaves size = 4464 }
+		}
+	}
+
+	s:STATE_BALUCHISTAN = {
+		region_state:KAL = {
+			create_pop = { culture = baluchi religion = sunni size = 558000 }
+			create_pop = { culture = pashtun religion = sunni size = 37200 }
+			create_pop = { culture = lacustrine_bantu religion = sunni pop_type = slaves size = 24800 }
+		}
+		region_state:KAN = {
+			create_pop = { culture = baluchi size = 34668 }
+			create_pop = { culture = lacustrine_bantu pop_type = slaves size = 332 }
+		}
+		region_state:MAK = {
+			create_pop = { culture = baluchi religion = sunni size = 463200 }
+			create_pop = { culture = lacustrine_bantu religion = sunni pop_type = slaves size = 16800 }
+		}
+		region_state:OMA = {
+			create_pop = { culture = baluchi size = 4496 }
+			create_pop = { culture = lacustrine_bantu pop_type = slaves size = 329 }
+			create_pop = { culture = bedouin size = 175 }
+		}
+	}
+	s:STATE_LHASA = {
+		region_state:TIB = {
+			create_pop = { culture = tibetan religion = gelugpa size = 1081000 }
+			create_pop = { culture = han religion = confucian size = 51750 }
+			create_pop = { culture = manchu religion = confucian size = 11500 }
+			create_pop = { culture = nepali religion = hindu pop_type = shopkeepers size = 5750 }
+		}
+	}
+	s:STATE_NGARI = {
+		region_state:TIB = {
+			create_pop = { culture = tibetan religion = gelugpa size = 266000 }
+			create_pop = { culture = han religion = confucian size = 8400 }
+			create_pop = { culture = kachin religion = gelugpa size = 5600 }
+		}
+	}
+	s:STATE_HIMALAYAS = {
+		region_state:NEP = {
+			create_pop = { culture = nepali religion = hindu size = 2904000 }
+			create_pop = { culture = tibetan religion = gelugpa size = 722000 }
+			create_pop = { culture = bihari religion = animist size = 704000 }
+		}
+		region_state:TIB = {
+			create_pop = { culture = tibetan religion = gelugpa size = 70000 }
+		}
+	}
+	s:STATE_EASTERN_HIMALAYAS = {
+		region_state:BHU = {
+			create_pop = { culture = naga size = 1030 }
+			create_pop = { culture = kachin size = 1078 }
+			create_pop = { culture = assamese size = 359 }
+			create_pop = { culture = tibetan size = 141948 }
+			create_pop = { culture = nepali size = 15585 }
+		}
+		region_state:TIB = {
+			create_pop = { culture = tibetan religion = gelugpa size = 102000 }
+			create_pop = { culture = kachin religion = gelugpa size = 21000 }
+			create_pop = { culture = naga religion = animist size = 19500 }
+			create_pop = { culture = assamese religion = hindu size = 7500 }
+		}
+		region_state:SIK = {
+			create_pop = { culture = tibetan size = 64308 }
+			create_pop = { culture = nepali size = 25692 }
+		}
+	}
+}
