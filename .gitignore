@@ -1,7 +1,0 @@
-__pycache__/
-*.py[cod]
-/.venv/
-/tmp*/
-.DS_Store
-Thumbs.db
-desktop.ini

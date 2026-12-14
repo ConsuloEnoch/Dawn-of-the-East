@@ -1,5 +1,0 @@
-# Keep release files byte-for-byte identical to the SHA-256 manifest.
-* -text
-*.dds binary
-*.png binary
-*.zip binary
