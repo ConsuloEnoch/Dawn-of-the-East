@@ -1,0 +1,40 @@
+﻿MIG = {
+    color = { 133 151 221 }
+    country_type = recognized
+    tier = empire
+    cultures = { han }
+    capital = STATE_NANJING
+}
+
+QNG = {
+    color = { 235 196 95 }
+    country_type = recognized
+    tier = empire
+    cultures = { manchu han }
+    capital = STATE_BEIJING
+}
+
+SCP = {
+    color = { 87 141 124 }
+    country_type = unrecognized
+    tier = kingdom
+    cultures = { han }
+    capital = STATE_SICHUAN
+}
+
+NAN = {
+    color = { 197 93 69 }
+    country_type = recognized
+    tier = kingdom
+    cultures = { han yue min }
+    capital = STATE_WEST_JAVA
+}
+
+ILI = {
+    color = { 175 133 93 }
+    country_type = unrecognized
+    tier = principality
+    cultures = { manchu uighur }
+    capital = STATE_JETISY
+}
+

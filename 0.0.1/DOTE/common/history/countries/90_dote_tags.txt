@@ -1,0 +1,17 @@
+﻿COUNTRIES = {
+    c:MIG ?= {
+        effect_starting_technology_tier_4_tech = yes
+    }
+    c:QNG ?= {
+        effect_starting_technology_tier_4_tech = yes
+    }
+    c:SCP ?= {
+        effect_starting_technology_tier_4_tech = yes
+    }
+    c:NAN ?= {
+        effect_starting_technology_tier_4_tech = yes
+    }
+    c:ILI ?= {
+        effect_starting_technology_tier_4_tech = yes
+    }
+}

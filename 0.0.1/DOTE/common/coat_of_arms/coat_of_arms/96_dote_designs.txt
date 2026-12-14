@@ -1,0 +1,168 @@
+﻿dote_flag_MIG = {
+    pattern = "pattern_solid.tga"
+    color1 = hsv360 { 2.6250 83.3333 75.2941 }
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        color1 = hsv360 { 44.0201 78.0392 100.0000 }
+        color2 = hsv360 { 44.0201 78.0392 100.0000 }
+        instance = {
+            position = { 0.500000 0.291667 }
+            scale = { 0.715884 0.715884 }
+            rotation = 0.000000
+        }
+    }
+    textured_emblem = {
+        texture = "te_dote_MIG_02.dds"
+        instance = {
+            position = { 0.500000 0.750000 }
+            scale = { 1.000000 0.500000 }
+            rotation = 0.000000
+        }
+    }
+    textured_emblem = {
+        texture = "te_dote_MIG_03.dds"
+        instance = {
+            position = { 0.500000 0.833333 }
+            scale = { 1.000000 0.250000 }
+            rotation = 0.000000
+        }
+    }
+}
+
+dote_flag_QNG = {
+    pattern = "pattern_solid.tga"
+    color1 = "yellow"
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "blue"
+        color2 = "blue"
+        instance = {
+            position = { 0.500000 0.500000 }
+            scale = { 0.310000 0.465000 }
+            rotation = 45.000000
+        }
+    }
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = {
+            position = { 0.500000 0.500000 }
+            scale = { 0.250000 0.375000 }
+            rotation = 45.000000
+        }
+    }
+    colored_emblem = {
+        texture = "ce_star_08.dds"
+        color1 = "blue"
+        color2 = "blue"
+        instance = {
+            position = { 0.500000 0.500000 }
+            scale = { 0.517565 0.517565 }
+            rotation = 0.000000
+        }
+    }
+    colored_emblem = {
+        texture = "ce_circle.dds"
+        color1 = "red"
+        color2 = "red"
+        instance = {
+            position = { 0.500000 0.500000 }
+            scale = { 0.257718 0.257718 }
+            rotation = 0.000000
+        }
+    }
+}
+
+dote_flag_ILI = {
+    pattern = "pattern_solid.tga"
+    color1 = "azure"
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = {
+            position = { 0.500000 0.820000 }
+            scale = { 1.000000 0.060000 }
+            rotation = 0.000000
+        }
+    }
+    colored_emblem = {
+        texture = "ce_crescent.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = {
+            position = { 0.440000 0.430000 }
+            scale = { 0.621503 0.624390 }
+            rotation = 0.000000
+        }
+    }
+    colored_emblem = {
+        texture = "ce_star_08.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        instance = {
+            position = { 0.610000 0.430000 }
+            scale = { 0.217043 0.217043 }
+            rotation = 0.000000
+        }
+    }
+}
+
+dote_flag_SCP = {
+    pattern = "pattern_solid.tga"
+    color1 = "green"
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = {
+            position = { 0.500000 0.710000 }
+            scale = { 1.000000 0.060000 }
+            rotation = 0.000000
+        }
+    }
+    colored_emblem = {
+        texture = "ce_solid.dds"
+        color1 = "white"
+        color2 = "white"
+        instance = {
+            position = { 0.500000 0.820000 }
+            scale = { 1.000000 0.030000 }
+            rotation = 0.000000
+        }
+    }
+    colored_emblem = {
+        texture = "ce_triangle.dds"
+        color1 = "yellow"
+        color2 = "yellow"
+        instance = {
+            position = { 0.500000 0.410000 }
+            scale = { 0.460800 0.617931 }
+            rotation = 0.000000
+        }
+    }
+    colored_emblem = {
+        texture = "ce_triangle.dds"
+        color1 = "green"
+        color2 = "green"
+        instance = {
+            position = { 0.500000 0.480000 }
+            scale = { 0.256000 0.338391 }
+            rotation = 0.000000
+        }
+    }
+}
+
+dote_flag_NAN = {
+    pattern = "pattern_solid.tga"
+    color1 = "white"
+    textured_emblem = {
+        texture = "te_dote_NAN_01.dds"
+        instance = {
+            position = { 0.500000 0.500000 }
+            scale = { 1.000000 1.000000 }
+            rotation = 0.000000
+        }
+    }
+}

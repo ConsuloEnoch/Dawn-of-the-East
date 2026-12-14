@@ -1,0 +1,12 @@
+{
+  "name": "日出东方 · Dawn of the East 0.0.1",
+  "id": "local.dote.main",
+  "version": "0.0.1",
+  "supported_game_version": "1.15.*",
+  "game_id": "victoria3",
+  "tags": [],
+  "relationships": [],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}

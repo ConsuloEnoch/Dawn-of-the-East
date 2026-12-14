@@ -1,0 +1,20 @@
+﻿MIG = {
+    flag_definition = { coa = dote_flag_MIG priority = 1 }
+}
+
+QNG = {
+    flag_definition = { coa = dote_flag_QNG priority = 1 }
+}
+
+SCP = {
+    flag_definition = { coa = dote_flag_SCP priority = 1 }
+}
+
+NAN = {
+    flag_definition = { coa = dote_flag_NAN priority = 1 }
+}
+
+ILI = {
+    flag_definition = { coa = dote_flag_ILI priority = 1 }
+}
+
